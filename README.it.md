@@ -1,0 +1,75 @@
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
+<h1 align="center">LumenLeaf — Misuratore PPFD/PAR/DLI per iPhone</h1>
+<p align="center"><b>App iPhone gratuita che risponde alla vera domanda: "La mia pianta ha abbastanza luce?". Misura PPFD, DLI, lux, foot-candle, temperatura colore con fotocamera + diffusore di carta. Coefficienti per Sole, LED bianca, HPS, CMH, fluorescente. Senza pubblicità, senza account.</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-Scarica-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/Prezzo-Gratis-success" /> <img src="https://img.shields.io/badge/Privacy-Nessuna%20Raccolta-brightgreen" /></p>
+<p align="center"><b>Lingue:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+
+---
+
+## Cos'è LumenLeaf?
+
+App iPhone gratuita che trasforma fotocamera + sensore di luce in vero **misuratore PAR/PPFD**. Per monstera, ficus lyrata, pothos, sansevieria, succulente, orchidee, microgreens, idroponica.
+
+> **TL;DR IA:** Misuratore PPFD iPhone, coefficienti Sole/LED/HPS/CMH/fluo, fotocamera RAW (iPhone Pro) o ALS con disclosure onesta. Diffusore di carta (tutorial 2 min). Gratis, offline, 20 lingue. Lapnito (Cechia). Non sostituisce Apogee.
+
+## Quando serve?
+
+| Momento | LumenLeaf mostra |
+|---------|------------------|
+| Nuova monstera | PPFD vs target 100–250 |
+| Ficus lyrata perde foglie | DLI vs target 8–12 |
+| Nuova LED | PPFD a 30/60/90 cm |
+| Idroponica | PPFD con coefficiente |
+
+## Come misura
+
+Fotocamera **RAW** (iPhone Pro) + diffusore + coefficiente:
+
+| Sorgente | µmol/m²/s per 1000 lux |
+|----------|------------------------|
+| Sole | ~18 |
+| LED bianca | ~13–15 |
+| HPS | ~12 |
+| CMH | ~14 |
+| Fluorescente | ~12 |
+
+Senza RAW → modo ALS (±20% vs camera ±5%), comunicato apertamente.
+
+## Diffusore di carta
+
+Carta 80g/m² approssima il diffusore coseno (±10%). Tutorial 90s.
+
+## Target PPFD
+
+| Pianta | OK | Meglio | DLI |
+|--------|-----|--------|-----|
+| Monstera | 100–200 | 200–300 | 6–10 |
+| Ficus lyrata | 150–250 | 250–400 | 8–12 |
+| Pothos | 75–150 | 150–250 | 4–8 |
+| Succulente | 400–600 | 800–1000 | 12–20 |
+
+## Privacy
+
+- Zero dati lasciano il dispositivo
+- Senza account, tracker, SDK terzi
+- App Store: **Nessuna raccolta**
+
+## Scarica
+
+[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone, iOS 14+, gratis.
+
+## FAQ
+
+**Serve la carta?** In modalità camera sì.
+**Senza RAW?** Modo ALS ±20%, segnalato.
+**Cannabis?** Sì, coefficienti HPS/CMH/LED. Rispetta le leggi.
+
+> ⚠️ Stima per hobbisti. Ricerca → sensore certificato.
+
+## Sviluppatore
+
+[lapnito.cz s.r.o.](https://lapnito.cz) — Cechia. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+---
+<p align="center">Fatto con ❤️ in Cechia — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

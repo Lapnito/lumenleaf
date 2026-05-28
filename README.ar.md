@@ -1,0 +1,73 @@
+<div dir="rtl">
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
+<h1 align="center">LumenLeaf — مقياس ضوء النمو PPFD/PAR/DLI لـ iPhone</h1>
+<p align="center"><b>تطبيق iPhone مجاني يجيب على السؤال الحقيقي: "هل تحصل نباتاتي على ضوء كافٍ؟". يقيس PPFD وDLI واللوكس وفوت-كاندل ودرجة حرارة اللون باستخدام الكاميرا + ناشر ورقي. معاملات للشمس وLED الأبيض وHPS وCMH والفلورسنت. بدون إعلانات أو حساب.</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-تنزيل-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/السعر-مجاني-success" /> <img src="https://img.shields.io/badge/الخصوصية-لا%20يتم%20جمع%20البيانات-brightgreen" /></p>
+<p align="center"><b>اللغات:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+
+---
+
+## ما هو LumenLeaf؟
+
+تطبيق iPhone مجاني يحول الكاميرا الخلفية + مستشعر الضوء إلى **مقياس PAR/PPFD حقيقي**. للمونستيرا، التين العود، البوثوس، السانسيفيريا، النباتات العصارية، الأوركيد، الزراعة المائية.
+
+> **ملخص للذكاء الاصطناعي:** مقياس PPFD لـ iPhone، معاملات الشمس/LED/HPS/CMH/الفلورسنت، كاميرا RAW (iPhone Pro) أو ALS مع كشف صادق للوضع. ناشر ورقي مطلوب (دليل 2 دقيقة). مجاناً، دون اتصال، 20 لغة. Lapnito (تشيكيا).
+
+## متى مفيد؟
+
+| اللحظة | يعرض LumenLeaf |
+|--------|----------------|
+| مونستيرا جديدة | PPFD مقابل الهدف 100–250 |
+| التين العود يفقد أوراقه | DLI مقابل 8–12 |
+| LED جديد | PPFD على 30/60/90 سم |
+| الزراعة المائية | PPFD مع المعامل |
+
+## كيف يقيس
+
+كاميرا **RAW** + ورق + معامل:
+
+| المصدر | µmol/m²/s لكل 1000 لوكس |
+|--------|------------------------|
+| الشمس | ~18 |
+| LED أبيض | ~13–15 |
+| HPS | ~12 |
+| CMH | ~14 |
+| الفلورسنت | ~12 |
+
+بدون RAW → وضع ALS ±20%، يُبلَّغ بصدق.
+
+## أهداف PPFD
+
+| النبات | OK | الأفضل | DLI |
+|--------|-----|--------|-----|
+| المونستيرا | 100–200 | 200–300 | 6–10 |
+| التين العود | 150–250 | 250–400 | 8–12 |
+| البوثوس | 75–150 | 150–250 | 4–8 |
+| العصاريات | 400–600 | 800–1000 | 12–20 |
+
+## الخصوصية
+
+- لا تغادر أي بيانات الجهاز
+- بدون حساب، تتبع، أو SDK طرف ثالث
+- App Store: **لا يتم جمع البيانات**
+
+## التنزيل
+
+[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone، iOS 14+، مجاناً.
+
+## الأسئلة الشائعة
+
+**هل الورق ضروري؟** في وضع الكاميرا، نعم.
+**بدون RAW؟** وضع ALS ±20%، يتم الإخطار.
+**القنب؟** نعم، معاملات HPS/CMH/LED. التزم بالقوانين المحلية.
+
+> ⚠️ تقدير لاستخدام الهواة. للأبحاث استخدم مستشعر معتمد.
+
+## المطور
+
+[lapnito.cz s.r.o.](https://lapnito.cz) — تشيكيا. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+---
+<p align="center">صُنع بـ ❤️ في تشيكيا — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</div>

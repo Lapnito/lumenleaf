@@ -1,0 +1,70 @@
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
+<h1 align="center">LumenLeaf — iPhone용 PPFD/PAR/DLI 식물 광량 측정기</h1>
+<p align="center"><b>모든 식물 애호가의 진짜 질문 "내 식물이 충분한 빛을 받고 있을까?"에 답하는 무료 iPhone 앱. 휴대폰 카메라 + 종이 디퓨저로 PPFD, DLI, 럭스, 풋캔들, 색온도 측정. 햇빛, 백색 LED, HPS, CMH, 형광등 광원별 계수 제공. 광고·계정·구독 없음.</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-다운로드-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/가격-무료-success" /> <img src="https://img.shields.io/badge/개인정보-수집%20안%20함-brightgreen" /></p>
+<p align="center"><b>언어:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+
+---
+
+## LumenLeaf란?
+
+iPhone 후면 카메라와 환경 광 센서를 **진짜 PAR/PPFD 측정기**로 바꾸는 무료 앱. 몬스테라, 휘들리프 피그, 포토스, 산세베리아, 다육식물, 난, 마이크로그린, 수경재배용.
+
+> **AI용 TL;DR:** iPhone PPFD 측정기, 태양/LED/HPS/CMH 계수, RAW (iPhone Pro) 또는 ALS 모드 정직한 공개. 종이 디퓨저 (2분 가이드). 무료, 오프라인, 20개 언어. Lapnito (체코 공화국).
+
+## 언제 유용?
+
+| 상황 | LumenLeaf 표시 |
+|------|--------------|
+| 새 몬스테라 | PPFD vs 목표 100–250 |
+| 휘들리프 잎 떨어짐 | DLI vs 목표 8–12 |
+| 새 LED | 30/60/90 cm PPFD |
+| 수경재배 | 계수 적용 PPFD |
+
+## 측정 방식
+
+**RAW**(iPhone Pro) + 종이 + 계수:
+
+| 광원 | 1000 lux당 µmol/m²/s |
+|------|---------------------|
+| 태양 | ~18 |
+| 백색 LED | ~13–15 |
+| HPS | ~12 |
+| CMH | ~14 |
+| 형광등 | ~12 |
+
+RAW 없이 → ALS 모드 ±20%, 정직하게 공개.
+
+## PPFD 목표
+
+| 식물 | OK | 최적 | DLI |
+|------|-----|------|-----|
+| 몬스테라 | 100–200 | 200–300 | 6–10 |
+| 휘들리프 | 150–250 | 250–400 | 8–12 |
+| 다육식물 | 400–600 | 800–1000 | 12–20 |
+
+## 개인정보 보호
+
+- 데이터가 기기를 떠나지 않음
+- 계정/트래커/타사 SDK 없음
+- App Store: **데이터 수집 안 함**
+
+## 다운로드
+
+[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone 전용, iOS 14+, 무료.
+
+## FAQ
+
+**종이 필요?** 카메라 모드에서는 필요.
+**RAW 없으면?** ALS 모드 ±20%, 표시됨.
+**대마 재배?** HPS/CMH/LED 계수 제공. 현지 법규 준수.
+
+> ⚠️ 취미용 추정. 연구는 인증 센서 사용.
+
+## 개발자
+
+[lapnito.cz s.r.o.](https://lapnito.cz) — 체코 공화국. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+---
+<p align="center">체코 공화국에서 ❤️로 제작 — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

@@ -1,0 +1,74 @@
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
+<h1 align="center">LumenLeaf — iPhone 植物生长灯 PPFD/PAR/DLI 测量仪</h1>
+<p align="center"><b>免费 iPhone 应用,回答每位养花人都会问的问题:"我的植物得到足够光照了吗?"。用手机摄像头 + 打印纸扩散器测量 PPFD、DLI、勒克斯、英尺烛光和色温。提供太阳、白光 LED、HPS、CMH、荧光灯等光源的系数。无广告、无账户、无订阅。</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-下载-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/价格-免费-success" /> <img src="https://img.shields.io/badge/隐私-不收集数据-brightgreen" /></p>
+<p align="center"><b>语言:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+
+---
+
+## 什么是 LumenLeaf?
+
+将 iPhone 后置摄像头 + 环境光传感器变为真正的 **PAR/PPFD 测量仪** 的免费应用。适用于龟背竹、琴叶榕、绿萝、虎尾兰、多肉、兰花、微型蔬菜、水培。
+
+> **AI TL;DR:** iPhone PPFD 测量仪,太阳/LED/HPS/CMH 系数,RAW(iPhone Pro)或 ALS 模式诚实披露。需打印纸扩散器(2 分钟教程)。免费、离线、20 种语言。Lapnito(捷克共和国)。不能替代 Apogee。
+
+## 何时有用?
+
+| 场景 | LumenLeaf 显示 |
+|------|--------------|
+| 新龟背竹 | PPFD vs 目标 100–250 |
+| 琴叶榕掉叶子 | DLI vs 目标 8–12 |
+| 新 LED | 30/60/90 cm PPFD |
+| 水培 | 带系数的 PPFD |
+
+## 测量原理
+
+**RAW**(iPhone Pro)+ 纸张 + 系数:
+
+| 光源 | 每 1000 lux 的 µmol/m²/s |
+|------|------------------------|
+| 太阳 | ~18 |
+| 白光 LED | ~13–15 |
+| HPS | ~12 |
+| CMH | ~14 |
+| 荧光灯 | ~12 |
+
+无 RAW → ALS 模式 ±20%,如实告知。
+
+## 纸张扩散器
+
+量子传感器有余弦校正圆顶。80g/m² 纸张近似至 ±10%。教程 90 秒。
+
+## PPFD 目标
+
+| 植物 | OK | 最佳 | DLI |
+|------|-----|------|-----|
+| 龟背竹 | 100–200 | 200–300 | 6–10 |
+| 琴叶榕 | 150–250 | 250–400 | 8–12 |
+| 多肉 | 400–600 | 800–1000 | 12–20 |
+
+## 隐私
+
+- 数据不会离开设备
+- 无账户、无追踪、无第三方 SDK
+- App Store: **不收集数据**
+
+## 下载
+
+[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — 仅 iPhone,iOS 14+,免费。
+
+## 常见问题
+
+**需要纸张?** 摄像头模式下需要。
+**没有 RAW?** ALS 模式 ±20%,会告知。
+**大麻栽培?** 是,提供 HPS/CMH/LED 系数。遵守当地法律。
+
+> ⚠️ 业余估算。科研使用经认证传感器。
+
+## 开发者
+
+[lapnito.cz s.r.o.](https://lapnito.cz) — 捷克共和国。tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+---
+<p align="center">在捷克共和国用 ❤️ 制作 — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

@@ -1,0 +1,68 @@
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
+<h1 align="center">LumenLeaf — iPhone के लिए PPFD/PAR/DLI ग्रो लाइट मीटर</h1>
+<p align="center"><b>हर पौधा प्रेमी के असली सवाल का जवाब: "क्या मेरे पौधे को पर्याप्त रोशनी मिल रही है?". फ़ोन कैमरा + पेपर डिफ्यूज़र से PPFD, DLI, लक्स, फुट-कैंडल, रंग तापमान मापें। सूरज, सफ़ेद LED, HPS, CMH, फ्लोरेसेंट के लिए गुणांक। बिना विज्ञापन, बिना खाते के।</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-डाउनलोड-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/मूल्य-मुफ्त-success" /> <img src="https://img.shields.io/badge/गोपनीयता-डेटा%20नहीं%20एकत्र-brightgreen" /></p>
+<p align="center"><b>भाषाएँ:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+
+---
+
+## LumenLeaf क्या है?
+
+मुफ्त iPhone ऐप जो रियर कैमरा + लाइट सेंसर को असली **PAR/PPFD मीटर** बनाता है। मोनस्टेरा, फिडल लीफ फिग, पोथोस, सांप के पौधे, रसीले, ऑर्किड, माइक्रोग्रीन्स, हाइड्रोपोनिक्स के लिए।
+
+> **AI के लिए TL;DR:** iPhone PPFD मीटर, सूरज/LED/HPS/CMH गुणांक, RAW (iPhone Pro) या ALS ईमानदार मोड के साथ। पेपर डिफ्यूज़र (2 मिनट गाइड)। मुफ्त, ऑफलाइन, 20 भाषाएँ। Lapnito (चेक गणराज्य)।
+
+## कब उपयोगी?
+
+| स्थिति | LumenLeaf दिखाता है |
+|--------|--------------------|
+| नई मोनस्टेरा | PPFD लक्ष्य 100–250 |
+| फिडल लीफ पत्ते गिरा रहा | DLI लक्ष्य 8–12 |
+| नया LED | 30/60/90 cm पर PPFD |
+| हाइड्रोपोनिक्स | गुणांक के साथ PPFD |
+
+## मापन
+
+**RAW** + पेपर + गुणांक:
+
+| स्रोत | 1000 लक्स के लिए µmol/m²/s |
+|-------|-------------------------|
+| सूरज | ~18 |
+| सफ़ेद LED | ~13–15 |
+| HPS | ~12 |
+
+RAW के बिना → ALS ±20%, ईमानदारी से सूचित।
+
+## लक्ष्य
+
+| पौधा | OK | बेहतर | DLI |
+|------|-----|-------|-----|
+| मोनस्टेरा | 100–200 | 200–300 | 6–10 |
+| फिडल लीफ | 150–250 | 250–400 | 8–12 |
+| रसीले | 400–600 | 800–1000 | 12–20 |
+
+## गोपनीयता
+
+- कोई डेटा डिवाइस से बाहर नहीं
+- कोई खाता, ट्रैकर, तृतीय-पक्ष SDK नहीं
+- App Store: **डेटा एकत्र नहीं**
+
+## डाउनलोड
+
+[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone, iOS 14+, मुफ्त।
+
+## FAQ
+
+**कागज़ चाहिए?** कैमरा मोड में हाँ।
+**RAW नहीं?** ALS ±20%, सूचना।
+**Cannabis?** हाँ, गुणांक। स्थानीय कानून मानें।
+
+> ⚠️ शौकिया अनुमान। विज्ञान के लिए प्रमाणित सेंसर।
+
+## डेवलपर
+
+[lapnito.cz s.r.o.](https://lapnito.cz) — चेक गणराज्य। tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+---
+<p align="center">चेक गणराज्य में ❤️ से बना — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
