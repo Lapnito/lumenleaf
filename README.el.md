@@ -151,7 +151,7 @@
 [lapnito.cz s.r.o.](https://lapnito.cz) — μικρό ανεξάρτητο στούντιο ανάπτυξης στην Τσεχία.
 
 - Email: tom@lapnito.cz
-- Περισσότερες εφαρμογές iOS: [Lapnito στο App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Περισσότερες εφαρμογές iOS: [Lapnito στο App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Περισσότερες εφαρμογές Android: [Lapnito στο Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Αποποίηση ευθύνης:** Το LumenLeaf παρέχει εκτιμήσεις PPFD κατάλληλες για αποφάσεις ερασιτεχνικής φροντίδας φυτών. Δεν είναι βαθμονομημένο ερευνητικό όργανο. Οι νόμοι καλλιέργειας διαφέρουν ανά δικαιοδοσία.

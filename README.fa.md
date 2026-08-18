@@ -150,7 +150,7 @@ LumenLeaf (۱) را از دوربین پشتی در **حالت RAW** می‌گی
 [lapnito.cz s.r.o.](https://lapnito.cz) — یک استودیو توسعه مستقل کوچک در جمهوری چک.
 
 - ایمیل: tom@lapnito.cz
-- اپلیکیشن‌های iOS بیشتر: [Lapnito در App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- اپلیکیشن‌های iOS بیشتر: [Lapnito در App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - اپلیکیشن‌های Android بیشتر: [Lapnito در Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **سلب مسئولیت:** LumenLeaf تخمین‌های PPFD مناسب برای تصمیمات مراقبت از گیاه آماتور را ارائه می‌دهد. این یک ابزار تحقیقاتی کالیبره شده نیست. قوانین کشت بسته به منطقه متفاوت است.

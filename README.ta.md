@@ -151,7 +151,7 @@ iPhone மட்டும். iOS 14+. இலவசம்.
 [lapnito.cz s.r.o.](https://lapnito.cz) — செக் குடியரசில் உள்ள சிறிய சுயாதீன மேம்பாட்டு ஸ்டூடியோ.
 
 - மின்னஞ்சல்: tom@lapnito.cz
-- மேலும் iOS செயலிகள்: [App Store இல் Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- மேலும் iOS செயலிகள்: [App Store இல் Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - மேலும் Android செயலிகள்: [Google Play இல் Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **மறுப்பு:** LumenLeaf பொழுதுபோக்கு தாவர பராமரிப்பு முடிவுகளுக்கு ஏற்ற PPFD மதிப்பீடுகளை வழங்குகிறது. இது அளவீடு செய்யப்பட்ட ஆராய்ச்சி கருவி அல்ல. வளர்ப்பு சட்டங்கள் அதிகார வரம்பைப் பொறுத்து மாறுபடும்.

@@ -146,7 +146,7 @@ LumenLeaf (1) کو پچھلے کیمرے سے **RAW موڈ** میں حاصل ک�
 
 [lapnitocz s.r.o.](https://lapnito.cz) — چیک جمہوریہ۔
 - ای میل: tom@lapnito.cz
-- مزید iOS ایپس: [App Store پر Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- مزید iOS ایپس: [App Store پر Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - مزید Android ایپس: [Google Play پر Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **انتباہ:** LumenLeaf شوقین پودے کی دیکھ بھال کے فیصلوں کے لیے موزوں PPFD تخمینے فراہم کرتا ہے۔ یہ کیلیبریٹڈ ریسرچ آلہ نہیں ہے۔ کاشت کے قوانین دائرہ اختیار کے مطابق مختلف ہیں۔

@@ -151,7 +151,7 @@ iPhone sahaja. iOS 14+. Percuma.
 [lapnito.cz s.r.o.](https://lapnito.cz) — studio pembangunan bebas kecil di Republik Czech.
 
 - E-mel: tom@lapnito.cz
-- Lebih banyak aplikasi iOS: [Lapnito di App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Lebih banyak aplikasi iOS: [Lapnito di App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Lebih banyak aplikasi Android: [Lapnito di Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Penafian:** LumenLeaf menyediakan anggaran PPFD sesuai untuk keputusan penjagaan tumbuhan hobi. Ia bukan instrumen penyelidikan yang ditentukur. Undang-undang penanaman berbeza mengikut bidang kuasa.

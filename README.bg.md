@@ -151,7 +151,7 @@ LumenLeaf получава (1) от задната камера в **RAW реж�
 [lapnito.cz s.r.o.](https://lapnito.cz) — малко независимо студио за разработка в Чехия.
 
 - Имейл: tom@lapnito.cz
-- Още iOS приложения: [Lapnito в App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Още iOS приложения: [Lapnito в App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Още Android приложения: [Lapnito в Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Отказ от отговорност:** LumenLeaf предоставя PPFD оценки, подходящи за любителски решения за грижа за растенията. Не е калибриран изследователски инструмент. Законите за отглеждане се различават според юрисдикцията.

@@ -69,7 +69,7 @@ Papier 80g/m² przybliża kopułę kosinusową do ±10%. Instrukcja 90s.
 
 ## Deweloper
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Czechy. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+[lapnito.cz s.r.o.](https://lapnito.cz) — Czechy. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ---
 <p align="center">Stworzono z ❤️ w Czechach — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

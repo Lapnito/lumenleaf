@@ -151,7 +151,7 @@ iPhone pekee. iOS 14+. Bure.
 [lapnito.cz s.r.o.](https://lapnito.cz) — studio ndogo huru ya usanidi katika Jamhuri ya Czech.
 
 - Barua pepe: tom@lapnito.cz
-- Programu zaidi za iOS: [Lapnito kwenye App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Programu zaidi za iOS: [Lapnito kwenye App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Programu zaidi za Android: [Lapnito kwenye Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Kanusho:** LumenLeaf hutoa makadirio ya PPFD yanayofaa kwa maamuzi ya utunzaji wa mimea ya kujifurahisha. Si chombo cha utafiti kilichorekebishwa. Sheria za kilimo hutofautiana kwa mamlaka.

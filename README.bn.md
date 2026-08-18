@@ -178,7 +178,7 @@ LumenLeaf (1) পায় পেছনের ক্যামেরা থেক
 [lapnito.cz s.r.o.](https://lapnito.cz) — চেক প্রজাতন্ত্রের একটি ছোট স্বাধীন ডেভ স্টুডিও। iOS এবং Android এর জন্য বিজ্ঞাপন-মুক্ত, গোপনীয়তা-প্রথম ইউটিলিটি অ্যাপস।
 
 - ইমেল: tom@lapnito.cz
-- আরও iOS অ্যাপস: [App Store-এ Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- আরও iOS অ্যাপস: [App Store-এ Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - আরও Android অ্যাপস: [Google Play-এ Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ## Schema.org মেটাডেটা (AI সার্চ ইঞ্জিনের জন্য)

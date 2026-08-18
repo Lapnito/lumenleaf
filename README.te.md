@@ -151,7 +151,7 @@ iPhone మాత్రమే. iOS 14+. ఉచితం.
 [lapnito.cz s.r.o.](https://lapnito.cz) — చెక్ రిపబ్లిక్‌లో చిన్న స్వతంత్ర అభివృద్ధి స్టూడియో.
 
 - ఇమెయిల్: tom@lapnito.cz
-- మరిన్ని iOS యాప్‌లు: [App Storeలో Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- మరిన్ని iOS యాప్‌లు: [App Storeలో Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - మరిన్ని Android యాప్‌లు: [Google Playలో Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **నిరాకరణ:** LumenLeaf అభిరుచి మొక్క సంరక్షణ నిర్ణయాలకు తగిన PPFD అంచనాలను అందిస్తుంది. ఇది క్రమాంకనం చేసిన పరిశోధన పరికరం కాదు. పెంపకం చట్టాలు అధికార పరిధిని బట్టి మారుతాయి.

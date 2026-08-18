@@ -151,7 +151,7 @@ Csak iPhone. iOS 14+. Ingyenes.
 [lapnito.cz s.r.o.](https://lapnito.cz) — kis független fejlesztőstúdió Csehországban.
 
 - E-mail: tom@lapnito.cz
-- További iOS-appok: [Lapnito az App Store-ban](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- További iOS-appok: [Lapnito az App Store-ban](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - További Android-appok: [Lapnito a Google Playen](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Jogi nyilatkozat:** A LumenLeaf hobbi növénygondozási döntésekhez alkalmas PPFD-becsléseket ad. Nem kalibrált kutatási műszer. A termesztési törvények joghatóságonként eltérnek.

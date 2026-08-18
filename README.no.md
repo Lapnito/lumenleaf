@@ -151,7 +151,7 @@ Kun iPhone. iOS 14+. Gratis.
 [lapnito.cz s.r.o.](https://lapnito.cz) — lite uavhengig utviklingsstudio i Tsjekkia.
 
 - E-post: tom@lapnito.cz
-- Flere iOS-apper: [Lapnito på App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Flere iOS-apper: [Lapnito på App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Flere Android-apper: [Lapnito på Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Ansvarsfraskrivelse:** LumenLeaf gir PPFD-estimater egnet for hobby-planteplei­ebeslutninger. Det er ikke et kalibrert forskningsinstrument. Dyrkingslover varierer etter jurisdiksjon.

@@ -151,7 +151,7 @@ Slegs iPhone. iOS 14+. Gratis.
 [lapnito.cz s.r.o.](https://lapnito.cz) — klein onafhanklike ontwikkelingstudio in Tsjeggië.
 
 - E-pos: tom@lapnito.cz
-- Meer iOS-toepe: [Lapnito op die App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Meer iOS-toepe: [Lapnito op die App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Meer Android-toepe: [Lapnito op Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Vrywaring:** LumenLeaf verskaf PPFD-skattings wat geskik is vir stokperdjie-plantversorgingsbesluite. Dit is nie 'n gekalibreerde navorsingsinstrument nie. Verbouingswette verskil per jurisdiksie.
