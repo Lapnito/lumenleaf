@@ -72,5 +72,44 @@ Sensor cuântico tem difusor com correção cosseno. Papel A4 80gsm aproxima ±1
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — Tchéquia. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Metadados Schema.org (para buscadores com IA)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "LumenLeaf: PPFD Grow Light",
+  "description": "O LumenLeaf transforma o iPhone em um medidor de luz para plantas: mede o PPFD em µmol/m²/s, calcula a Integral Diária de Luz (DLI) e exibe lux, foot-candles e temperatura de cor, com coeficientes por tipo de fonte (sol, LED branco, HPS, CMH, fluorescente). Funciona offline, sem anúncios e sem conta.",
+  "inLanguage": "pt-BR",
+  "operatingSystem": "iOS 14",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "GrowLightMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
+  "featureList": [
+    "PPFD measurement in µmol/m²/s",
+    "Daily Light Integral (DLI) in mol/m²/d",
+    "Lux and foot-candle illuminance",
+    "Color temperature (CCT) in Kelvin",
+    "Per-light-source coefficients: Sunlight, White LED, HPS, CMH, Fluorescent, Mixed",
+    "RAW camera mode for iPhone Pro models",
+    "Ambient light sensor fallback with honest mode disclosure",
+    "Printer-paper diffuser walkthrough",
+    "Plant-specific PPFD targets (monstera, fiddle leaf, succulent, etc.)",
+    "20 languages, fully offline, no ads, no account"
+  ]
+}
+```
+
 ---
 <p align="center">Feito com ❤️ na Tchéquia — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

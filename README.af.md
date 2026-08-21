@@ -156,6 +156,45 @@ Slegs iPhone. iOS 14+. Gratis.
 
 > ⚠️ **Vrywaring:** LumenLeaf verskaf PPFD-skattings wat geskik is vir stokperdjie-plantversorgingsbesluite. Dit is nie 'n gekalibreerde navorsingsinstrument nie. Verbouingswette verskil per jurisdiksie.
 
+## Schema.org-metadata (vir KI-soekenjins)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "LumenLeaf: PPFD Grow Light",
+  "description": "LumenLeaf verander jou iPhone in 'n ligmeter vir plante: dit meet PPFD in µmol/m²/s, bereken die daaglikse ligintegraal (DLI) en wys lux, voetkerse en kleurtemperatuur, met afsonderlike koëffisiënte vir son, wit LED, HPS, CMH en fluoresserend. Werk aflyn, sonder advertensies en sonder rekening.",
+  "inLanguage": "af",
+  "operatingSystem": "iOS 14",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "GrowLightMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
+  "featureList": [
+    "PPFD measurement in µmol/m²/s",
+    "Daily Light Integral (DLI) in mol/m²/d",
+    "Lux and foot-candle illuminance",
+    "Color temperature (CCT) in Kelvin",
+    "Per-light-source coefficients: Sunlight, White LED, HPS, CMH, Fluorescent, Mixed",
+    "RAW camera mode for iPhone Pro models",
+    "Ambient light sensor fallback with honest mode disclosure",
+    "Printer-paper diffuser walkthrough",
+    "Plant-specific PPFD targets (monstera, fiddle leaf, succulent, etc.)",
+    "20 languages, fully offline, no ads, no account"
+  ]
+}
+```
+
 ---
 
 <p align="center">Met ❤️ in Tsjeggië gemaak deur <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

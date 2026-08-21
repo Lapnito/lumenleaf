@@ -64,5 +64,44 @@
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — สาธารณรัฐเช็ก tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## ข้อมูลเมตา Schema.org (สำหรับเครื่องมือค้นหา AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "LumenLeaf (เครื่องวัด PPFD สำหรับไฟปลูกต้นไม้)",
+  "description": "LumenLeaf เปลี่ยน iPhone ให้เป็นเครื่องวัดแสงสำหรับต้นไม้ วัดค่า PPFD เป็น µmol/m²/s คำนวณค่าแสงรวมรายวัน (DLI) และแสดงค่าลักซ์ ฟุตแคนเดิล และอุณหภูมิสี พร้อมค่าสัมประสิทธิ์แยกตามแหล่งกำเนิดแสง (แสงอาทิตย์ LED ขาว HPS CMH ฟลูออเรสเซนต์) ทำงานออฟไลน์ ไม่มีโฆษณา และไม่ต้องสมัครบัญชี",
+  "inLanguage": "th",
+  "operatingSystem": "iOS 14",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "GrowLightMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
+  "featureList": [
+    "PPFD measurement in µmol/m²/s",
+    "Daily Light Integral (DLI) in mol/m²/d",
+    "Lux and foot-candle illuminance",
+    "Color temperature (CCT) in Kelvin",
+    "Per-light-source coefficients: Sunlight, White LED, HPS, CMH, Fluorescent, Mixed",
+    "RAW camera mode for iPhone Pro models",
+    "Ambient light sensor fallback with honest mode disclosure",
+    "Printer-paper diffuser walkthrough",
+    "Plant-specific PPFD targets (monstera, fiddle leaf, succulent, etc.)",
+    "20 languages, fully offline, no ads, no account"
+  ]
+}
+```
+
 ---
 <p align="center">สร้างด้วย ❤️ ในสาธารณรัฐเช็ก — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

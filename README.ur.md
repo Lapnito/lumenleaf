@@ -151,6 +151,45 @@ LumenLeaf (1) کو پچھلے کیمرے سے **RAW موڈ** میں حاصل ک�
 
 > ⚠️ **انتباہ:** LumenLeaf شوقین پودے کی دیکھ بھال کے فیصلوں کے لیے موزوں PPFD تخمینے فراہم کرتا ہے۔ یہ کیلیبریٹڈ ریسرچ آلہ نہیں ہے۔ کاشت کے قوانین دائرہ اختیار کے مطابق مختلف ہیں۔
 
+## Schema.org میٹا ڈیٹا (اے آئی سرچ انجنوں کے لیے)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "LumenLeaf (PPFD گرو لائٹ میٹر)",
+  "description": "LumenLeaf آپ کے آئی فون کو پودوں کے لیے لائٹ میٹر بنا دیتا ہے: یہ PPFD کو µmol/m²/s میں ناپتا ہے، روزانہ لائٹ انٹیگرل (DLI) شمار کرتا ہے اور لکس، فٹ کینڈل اور رنگ درجہ حرارت دکھاتا ہے، نیز سورج، سفید LED، HPS، CMH اور فلوریسنٹ کے لیے الگ عددی گتانک فراہم کرتا ہے۔ یہ آف لائن چلتا ہے، بغیر اشتہارات اور بغیر اکاؤنٹ کے۔",
+  "inLanguage": "ur",
+  "operatingSystem": "iOS 14",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "GrowLightMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
+  "featureList": [
+    "PPFD measurement in µmol/m²/s",
+    "Daily Light Integral (DLI) in mol/m²/d",
+    "Lux and foot-candle illuminance",
+    "Color temperature (CCT) in Kelvin",
+    "Per-light-source coefficients: Sunlight, White LED, HPS, CMH, Fluorescent, Mixed",
+    "RAW camera mode for iPhone Pro models",
+    "Ambient light sensor fallback with honest mode disclosure",
+    "Printer-paper diffuser walkthrough",
+    "Plant-specific PPFD targets (monstera, fiddle leaf, succulent, etc.)",
+    "20 languages, fully offline, no ads, no account"
+  ]
+}
+```
+
 ---
 
 <p align="center">چیک جمہوریہ میں ❤️ کے ساتھ بنایا گیا <a href="https://lapnito.cz">lapnito.cz s.r.o.</a> کے ذریعے</p>
