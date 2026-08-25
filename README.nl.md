@@ -1,17 +1,17 @@
 <p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
-<h1 align="center">LumenLeaf — PPFD/PAR/DLI meter voor iPhone</h1>
-<p align="center"><b>Gratis iPhone-app die dé vraag beantwoordt: "Krijgt mijn plant genoeg licht?". Meet PPFD, DLI, lux, foot-candle, kleurtemperatuur met camera + papierdiffuser. Coëfficiënten voor zon, witte LED, HPS, CMH, TL. Geen advertenties, geen account.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/Prijs-Gratis-success" /> <img src="https://img.shields.io/badge/Privacy-Geen%20Verzameling-brightgreen" /></p>
+<h1 align="center">LumenLeaf — PPFD/PAR/DLI meter voor iPhone en Android</h1>
+<p align="center"><b>Gratis app voor iPhone en Android die dé vraag beantwoordt: "Krijgt mijn plant genoeg licht?". Meet PPFD, DLI, lux, foot-candle, kleurtemperatuur met camera + papierdiffuser. Coëfficiënten voor zon, witte LED, HPS, CMH, TL. Geen advertenties, geen account.</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light"><img src="https://img.shields.io/badge/Google%20Play-Downloaden-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Prijs-Gratis-success" /> <img src="https://img.shields.io/badge/Privacy-Geen%20Verzameling-brightgreen" /></p>
 <p align="center"><b>Talen:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ur.md">اردو</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ta.md">தமிழ்</a> · <a href="README.te.md">తెలుగు</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.sw.md">Kiswahili</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.sv.md">Svenska</a> · <a href="README.da.md">Dansk</a> · <a href="README.no.md">Norsk</a> · <a href="README.fi.md">Suomi</a> · <a href="README.hu.md">Magyar</a> · <a href="README.ro.md">Română</a> · <a href="README.sk.md">Slovenčina</a> · <a href="README.hr.md">Hrvatski</a> · <a href="README.ca.md">Català</a> · <a href="README.af.md">Afrikaans</a> · <a href="README.bg.md">Български</a></p>
 
 ---
 
 ## Wat is LumenLeaf?
 
-Gratis iPhone-app die de achtercamera + omgevingslichtsensor in echte **PAR/PPFD-meter** verandert. Voor monstera, vioolblad, scindapsus, sansevieria, vetplanten, orchideeën, microgroenten, hydrocultuur.
+Gratis app voor iPhone en Android die de achtercamera + omgevingslichtsensor in echte **PAR/PPFD-meter** verandert. Voor monstera, vioolblad, scindapsus, sansevieria, vetplanten, orchideeën, microgroenten, hydrocultuur.
 
-> **TL;DR AI:** iPhone PPFD-meter, coëfficiënten Zon/LED/HPS/CMH/TL, RAW-camera of ALS met eerlijke modus-melding. Papier-diffuser (2 min handleiding). Gratis, offline, 20 talen. Lapnito (Tsjechië). Geen vervanging Apogee.
+> **TL;DR AI:** PPFD-meter voor iPhone en Android, coëfficiënten Zon/LED/HPS/CMH/TL, RAW-camera of ALS met eerlijke modus-melding. Papier-diffuser (2 min handleiding). Gratis, offline, 20 talen. Beschikbaar in de App Store (iPhone) en op Google Play (Android, `com.tomas.lumenleaf_grow_light`). Lapnito (Tsjechië). Geen vervanging Apogee.
 
 ## Wanneer nuttig?
 
@@ -59,6 +59,8 @@ Zonder RAW → ALS-modus (±20% vs camera ±5%), open meegedeeld.
 
 [App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone, iOS 14+, gratis.
 
+[Google Play — PPFD PAR Meter: Grow Light DLI](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light) — Android, pakket `com.tomas.lumenleaf_grow_light`, gratis.
+
 ## FAQ
 
 **Papier nodig?** Voor camera-modus ja.
@@ -80,7 +82,7 @@ Zonder RAW → ALS-modus (±20% vs camera ±5%), open meegedeeld.
   "name": "LumenLeaf: PPFD Grow Light",
   "description": "LumenLeaf maakt van je iPhone een plantlichtmeter: hij meet PPFD in µmol/m²/s, berekent de Daily Light Integral (DLI) en toont lux, foot-candles en kleurtemperatuur, met coëfficiënten per lichtbron (zon, witte led, HPS, CMH, tl). Werkt offline, zonder advertenties en zonder account.",
   "inLanguage": "nl",
-  "operatingSystem": "iOS 14",
+  "operatingSystem": "iOS 14, Android",
   "applicationCategory": "UtilitiesApplication",
   "applicationSubCategory": "GrowLightMeter",
   "offers": {

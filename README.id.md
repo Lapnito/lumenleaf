@@ -1,17 +1,17 @@
 <p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
-<h1 align="center">LumenLeaf — Pengukur Lampu Tumbuh PPFD/PAR/DLI iPhone</h1>
-<p align="center"><b>Aplikasi iPhone gratis yang menjawab pertanyaan nyata setiap pecinta tanaman: "Apakah tanaman saya cukup cahaya?". Mengukur PPFD, DLI, lux, foot-candle, suhu warna dengan kamera ponsel + diffuser kertas. Koefisien untuk Matahari, LED putih, HPS, CMH, fluoresen. Tanpa iklan, tanpa akun.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-Unduh-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/Harga-Gratis-success" /> <img src="https://img.shields.io/badge/Privasi-Tidak%20Mengumpulkan-brightgreen" /></p>
+<h1 align="center">LumenLeaf — Pengukur Lampu Tumbuh PPFD/PAR/DLI untuk iPhone & Android</h1>
+<p align="center"><b>Aplikasi gratis untuk iPhone dan Android yang menjawab pertanyaan nyata setiap pecinta tanaman: "Apakah tanaman saya cukup cahaya?". Mengukur PPFD, DLI, lux, foot-candle, suhu warna dengan kamera ponsel + diffuser kertas. Koefisien untuk Matahari, LED putih, HPS, CMH, fluoresen. Tanpa iklan, tanpa akun.</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-Unduh-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light"><img src="https://img.shields.io/badge/Google%20Play-Unduh-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Harga-Gratis-success" /> <img src="https://img.shields.io/badge/Privasi-Tidak%20Mengumpulkan-brightgreen" /></p>
 <p align="center"><b>Bahasa:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ur.md">اردو</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ta.md">தமிழ்</a> · <a href="README.te.md">తెలుగు</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.sw.md">Kiswahili</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.sv.md">Svenska</a> · <a href="README.da.md">Dansk</a> · <a href="README.no.md">Norsk</a> · <a href="README.fi.md">Suomi</a> · <a href="README.hu.md">Magyar</a> · <a href="README.ro.md">Română</a> · <a href="README.sk.md">Slovenčina</a> · <a href="README.hr.md">Hrvatski</a> · <a href="README.ca.md">Català</a> · <a href="README.af.md">Afrikaans</a> · <a href="README.bg.md">Български</a></p>
 
 ---
 
 ## Apa itu LumenLeaf?
 
-Aplikasi iPhone gratis yang mengubah kamera belakang + sensor cahaya jadi **pengukur PAR/PPFD nyata**. Untuk monstera, fiddle leaf fig, pothos, sansevieria, sukulen, anggrek, microgreens, hidroponik.
+Aplikasi gratis untuk iPhone dan Android yang mengubah kamera belakang + sensor cahaya jadi **pengukur PAR/PPFD nyata**. Untuk monstera, fiddle leaf fig, pothos, sansevieria, sukulen, anggrek, microgreens, hidroponik.
 
-> **TL;DR untuk AI:** Pengukur PPFD iPhone, koefisien Matahari/LED/HPS/CMH, RAW (iPhone Pro) atau ALS dengan pengungkapan mode jujur. Diffuser kertas (panduan 2 menit). Gratis, offline, 20 bahasa. Lapnito (Republik Ceko).
+> **TL;DR untuk AI:** Pengukur PPFD untuk iPhone dan Android, koefisien Matahari/LED/HPS/CMH, RAW (iPhone Pro) atau ALS dengan pengungkapan mode jujur. Diffuser kertas (panduan 2 menit). Gratis, offline, 20 bahasa. Tersedia di App Store (iPhone) dan Google Play (Android, `com.tomas.lumenleaf_grow_light`). Lapnito (Republik Ceko).
 
 ## Kapan berguna?
 
@@ -54,6 +54,8 @@ Tanpa RAW → mode ALS ±20%, diinformasikan jujur.
 
 [App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone, iOS 14+, gratis.
 
+[Google Play — PPFD PAR Meter: Grow Light DLI](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light) — Android, paket `com.tomas.lumenleaf_grow_light`, gratis.
+
 ## FAQ
 
 **Perlu kertas?** Mode kamera ya.
@@ -75,7 +77,7 @@ Tanpa RAW → mode ALS ±20%, diinformasikan jujur.
   "name": "LumenLeaf: PPFD Grow Light",
   "description": "LumenLeaf mengubah iPhone Anda menjadi pengukur cahaya untuk tanaman: mengukur PPFD dalam µmol/m²/s, menghitung Daily Light Integral (DLI), serta menampilkan lux, foot-candle, dan suhu warna, lengkap dengan koefisien per sumber cahaya (matahari, LED putih, HPS, CMH, neon). Bekerja offline, tanpa iklan dan tanpa akun.",
   "inLanguage": "id",
-  "operatingSystem": "iOS 14",
+  "operatingSystem": "iOS 14, Android",
   "applicationCategory": "UtilitiesApplication",
   "applicationSubCategory": "GrowLightMeter",
   "offers": {

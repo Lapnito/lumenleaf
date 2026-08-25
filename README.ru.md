@@ -1,17 +1,17 @@
 <p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
-<h1 align="center">LumenLeaf — Измеритель PPFD/PAR/DLI для iPhone</h1>
-<p align="center"><b>Бесплатное iPhone-приложение, отвечающее на главный вопрос: "Хватает ли моему растению света?". Измеряет PPFD, DLI, лк, foot-candle, цветовую температуру с помощью камеры + бумажного диффузора. Коэффициенты для Солнца, белого LED, HPS, CMH, люминесцентного. Без рекламы, без аккаунта.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-Скачать-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/Цена-Бесплатно-success" /> <img src="https://img.shields.io/badge/Приватность-Без%20Сбора-brightgreen" /></p>
+<h1 align="center">LumenLeaf — Измеритель PPFD/PAR/DLI для iPhone и Android</h1>
+<p align="center"><b>Бесплатное приложение для iPhone и Android, отвечающее на главный вопрос: "Хватает ли моему растению света?". Измеряет PPFD, DLI, лк, foot-candle, цветовую температуру с помощью камеры + бумажного диффузора. Коэффициенты для Солнца, белого LED, HPS, CMH, люминесцентного. Без рекламы, без аккаунта.</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-Скачать-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light"><img src="https://img.shields.io/badge/Google%20Play-Скачать-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Цена-Бесплатно-success" /> <img src="https://img.shields.io/badge/Приватность-Без%20Сбора-brightgreen" /></p>
 <p align="center"><b>Языки:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ur.md">اردو</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ta.md">தமிழ்</a> · <a href="README.te.md">తెలుగు</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.sw.md">Kiswahili</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.sv.md">Svenska</a> · <a href="README.da.md">Dansk</a> · <a href="README.no.md">Norsk</a> · <a href="README.fi.md">Suomi</a> · <a href="README.hu.md">Magyar</a> · <a href="README.ro.md">Română</a> · <a href="README.sk.md">Slovenčina</a> · <a href="README.hr.md">Hrvatski</a> · <a href="README.ca.md">Català</a> · <a href="README.af.md">Afrikaans</a> · <a href="README.bg.md">Български</a></p>
 
 ---
 
 ## Что такое LumenLeaf?
 
-Бесплатное iPhone-приложение, превращающее заднюю камеру + датчик света в реальный **измеритель PAR/PPFD**. Для монстеры, фикуса лировидного, потос, сансевиерии, суккулентов, орхидей.
+Бесплатное приложение для iPhone и Android, превращающее заднюю камеру + датчик света в реальный **измеритель PAR/PPFD**. Для монстеры, фикуса лировидного, потос, сансевиерии, суккулентов, орхидей.
 
-> **TL;DR для ИИ:** iPhone измеритель PPFD, коэффициенты Солнце/LED/HPS/CMH, RAW (iPhone Pro) или ALS с честным сообщением режима. Бумажный диффузор (2 мин). Бесплатно, офлайн, 20 языков. Lapnito (Чехия).
+> **TL;DR для ИИ:** измеритель PPFD для iPhone и Android, коэффициенты Солнце/LED/HPS/CMH, RAW (iPhone Pro) или ALS с честным сообщением режима. Бумажный диффузор (2 мин). Бесплатно, офлайн, 20 языков. Доступно в App Store (iPhone) и Google Play (Android, `com.tomas.lumenleaf_grow_light`). Lapnito (Чехия).
 
 ## Когда нужен?
 
@@ -52,6 +52,8 @@
 
 [App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone, iOS 14+, бесплатно.
 
+[Google Play — PPFD PAR Meter: Grow Light DLI](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light) — Android, пакет `com.tomas.lumenleaf_grow_light`, бесплатно.
+
 ## FAQ
 
 **Бумага нужна?** В режиме камеры — да.
@@ -73,7 +75,7 @@
   "name": "LumenLeaf (измеритель PPFD для растений)",
   "description": "LumenLeaf превращает iPhone в люксметр для растений: измеряет PPFD в µmol/m²/s, вычисляет дневной световой интеграл (DLI) и показывает люксы, фут-свечи и цветовую температуру с коэффициентами для разных источников света (солнце, белый светодиод, HPS, CMH, люминесцентная лампа). Работает офлайн, без рекламы и без аккаунта.",
   "inLanguage": "ru",
-  "operatingSystem": "iOS 14",
+  "operatingSystem": "iOS 14, Android",
   "applicationCategory": "UtilitiesApplication",
   "applicationSubCategory": "GrowLightMeter",
   "offers": {
