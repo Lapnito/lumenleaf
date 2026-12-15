@@ -30,7 +30,7 @@
 <p align="center">
   <b>Languages:</b>
   <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
+  <a href="README.pt-BR.md">Português (BR)</a> ·
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
   <a href="README.it.md">Italiano</a> ·
@@ -47,7 +47,37 @@
   <a href="README.ko.md">한국어</a> ·
   <a href="README.id.md">Bahasa Indonesia</a> ·
   <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ur.md">اردو</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ta.md">தமிழ்</a> · <a href="README.te.md">తెలుగు</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.sw.md">Kiswahili</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.sv.md">Svenska</a> · <a href="README.da.md">Dansk</a> · <a href="README.no.md">Norsk</a> · <a href="README.fi.md">Suomi</a> · <a href="README.hu.md">Magyar</a> · <a href="README.ro.md">Română</a> · <a href="README.sk.md">Slovenčina</a> · <a href="README.hr.md">Hrvatski</a> · <a href="README.ca.md">Català</a> · <a href="README.af.md">Afrikaans</a> · <a href="README.bg.md">Български</a></p>
+  <a href="README.th.md">ภาษาไทย</a> ·
+  <a href="README.bn.md">বাংলা</a> ·
+  <a href="README.ca.md">Català</a> ·
+  <a href="README.da.md">Dansk</a> ·
+  <a href="README.el.md">Ελληνικά</a> ·
+  <a href="README.fi.md">Suomi</a> ·
+  <a href="README.gu.md">ગુજરાતી</a> ·
+  <a href="README.he.md">עברית</a> ·
+  <a href="README.hr.md">Hrvatski</a> ·
+  <a href="README.hu.md">Magyar</a> ·
+  <a href="README.kn.md">ಕನ್ನಡ</a> ·
+  <a href="README.ml.md">മലയാളം</a> ·
+  <a href="README.mr.md">मराठी</a> ·
+  <a href="README.ms.md">Bahasa Melayu</a> ·
+  <a href="README.no.md">Norsk</a> ·
+  <a href="README.or.md">ଓଡ଼ିଆ</a> ·
+  <a href="README.pa.md">ਪੰਜਾਬੀ</a> ·
+  <a href="README.ro.md">Română</a> ·
+  <a href="README.sk.md">Slovenčina</a> ·
+  <a href="README.sl.md">Slovenščina</a> ·
+  <a href="README.sv.md">Svenska</a> ·
+  <a href="README.ta.md">தமிழ்</a> ·
+  <a href="README.te.md">తెలుగు</a> ·
+  <a href="README.ur.md">اردو</a> ·
+  <a href="README.af.md">Afrikaans</a> ·
+  <a href="README.bg.md">Български</a> ·
+  <a href="README.fa.md">فارسی</a> ·
+  <a href="README.sw.md">Kiswahili</a> ·
+  <a href="README.pt-PT.md">Português (PT)</a> ·
+  <a href="README.zh-Hant.md">zh-Hant</a>
+</p>
 
 ---
 
