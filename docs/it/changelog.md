@@ -1,0 +1,35 @@
+# LumenLeaf: PPFD Grow Light - cronologia delle versioni
+
+Curato dallo sviluppatore (lapnito.cz s.r.o.). Verificato sugli store il 2026-11-27.
+
+LumenLeaf ha due versioni pubblicate sull'App Store, 1.0 e 2.0, e una versione di produzione su Google Play, chiamata 1.0. Questa pagina elenca solo le versioni presenti negli store. Le date sono quelle registrate dagli store. Quando uno store non ha note di rilascio, la voce lo indica.
+
+## Cosa è cambiato in LumenLeaf 2.0 sull'App Store?
+
+- Versione: 2.0
+- Stato: pronta per la vendita
+- Record della versione creato: 2026-11-09 (il giorno della pubblicazione non è indicato)
+
+Le note di rilascio della 2.0 non sono presenti nei dati degli store usati per questa pagina. Qui non viene fornito alcun elenco delle modifiche, perché nessuno può essere verificato.
+
+## Com'era LumenLeaf 1.0 sull'App Store?
+
+- Versione: 1.0
+- Stato: pronta per la vendita
+- Record della versione creato: 2026-05-20 (il giorno della pubblicazione non è indicato)
+
+La versione 1.0 non ha un testo "What's New" (novità) sull'App Store. Il suo testo promozionale dice: "Free PPFD, PAR & DLI meter for monstera, microgreens, herbs & hydroponics. No ads, no account, no subscription. Honest about camera vs. ALS accuracy." (misuratore gratuito di PPFD, PAR e DLI per monstera, microgreens, erbe aromatiche e idroponica; niente pubblicità, niente account, niente abbonamento; onesto sulla precisione della fotocamera rispetto al sensore di luce ambientale).
+
+## Quale versione c'è su Google Play?
+
+- Canale: produzione
+- Nome della versione: 1.0
+- Codice di versione: 6
+- Stato: completata
+- Ultimo aggiornamento della pagina dello store: "Jul 31, 2026"
+
+Le note di rilascio della versione su Google Play non sono presenti nei dati dello store. L'attuale descrizione su Google Play elenca misurazioni di PPFD / PAR, DLI, lux, foot-candle e temperatura di colore, 33 profili delle piante, sei modalità d'uso, cronologia delle misurazioni con esportazione in CSV e valori medi, massimi e minimi.
+
+## Perché questa pagina non elenca altre versioni?
+
+I dati degli store contengono esattamente queste versioni. Nessun'altra cronologia delle versioni è documentata e qui non ne viene inventata nessuna. Per i link di installazione vedi [Disponibilità](availability.md).
