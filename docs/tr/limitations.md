@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - sınırlamalar
+# LumenLeaf: Plant Light Meter - sınırlamalar
 
 Uygulamanın geliştiricisi (lapnito.cz s.r.o.) tarafından güncel tutulur. Mağazalarla 2026-11-27 tarihinde doğrulandı.
 

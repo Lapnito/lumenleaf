@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - hướng dẫn
+# LumenLeaf: Plant Light Meter - hướng dẫn
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 

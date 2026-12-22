@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - nơi tải
+# LumenLeaf: Plant Light Meter - nơi tải
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 
@@ -6,12 +6,12 @@ Hiện có thể cài LumenLeaf từ App Store cho iPhone và từ Google Play c
 
 ## Có cài được LumenLeaf trên iPhone không?
 
-Có. LumenLeaf có trên App Store với tên "LumenLeaf: PPFD Grow Light".
+Có. LumenLeaf có trên App Store với tên "LumenLeaf: Plant Light Meter".
 
 - Liên kết: https://apps.apple.com/us/app/id6771374329
 - Phiên bản: 2.0
 - Trạng thái: sẵn sàng phát hành
-- Phiên bản iOS tối thiểu: không được nêu trên trang cửa hàng
+- Phiên bản iOS tối thiểu: iOS 15.0+
 - Danh mục: Utilities (Tiện ích), danh mục phụ Lifestyle (Phong cách sống)
 - Xếp hạng độ tuổi: 4+
 
@@ -20,8 +20,8 @@ Có. LumenLeaf có trên App Store với tên "LumenLeaf: PPFD Grow Light".
 Có. LumenLeaf có trên Google Play với tên "PPFD PAR Meter: Grow Light DLI".
 
 - Liên kết: https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light
-- Tên bản phát hành chính thức: 1.0
-- Trang cập nhật lần cuối: "Jul 31, 2026"
+- Tên bản phát hành chính thức: 2.0
+- Trang cập nhật lần cuối: 2026-11-12
 - Phiên bản Android tối thiểu: không được nêu trên trang cửa hàng
 - Dung lượng tải xuống: không được nêu trên trang cửa hàng
 - Xếp hạng nội dung: "Everyone" (Mọi lứa tuổi)
@@ -29,10 +29,6 @@ Có. LumenLeaf có trên Google Play với tên "PPFD PAR Meter: Grow Light DLI"
 ## LumenLeaf có hoạt động giống nhau trên mọi điện thoại không?
 
 Không. Chế độ đo phụ thuộc vào thiết bị. Theo trang Google Play, trên hầu hết điện thoại Android, LumenLeaf đọc cảm biến ánh sáng môi trường (ALS) và ghi rõ giá trị là ước tính. Chế độ chuẩn camera (camera-grade) chỉ bật trên các thiết bị mà nhà phát triển đã hiệu chuẩn; trang cửa hàng gọi đó là "a short list today" (hiện chỉ là một danh sách ngắn). Ứng dụng luôn hiển thị bạn đang ở chế độ nào. Các trang cửa hàng không công bố danh sách thiết bị đã hiệu chuẩn.
-
-## Vì sao số phiên bản trên hai cửa hàng khác nhau?
-
-App Store hiển thị phiên bản 2.0, còn bản phát hành chính thức trên Google Play có tên 1.0. Ghi chú phát hành của các phiên bản này không được nêu trên trang cửa hàng. Xem [Lịch sử phiên bản](changelog.md).
 
 ## Trang cửa hàng có bao nhiêu ngôn ngữ?
 

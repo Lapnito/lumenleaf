@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - hạn chế
+# LumenLeaf: Plant Light Meter - hạn chế
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 

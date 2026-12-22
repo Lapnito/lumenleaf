@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - gizlilik
+# LumenLeaf: Plant Light Meter - gizlilik
 
 Uygulamanın geliştiricisi (lapnito.cz s.r.o.) tarafından güncel tutulur. Mağazalarla 2026-11-27 tarihinde doğrulandı.
 

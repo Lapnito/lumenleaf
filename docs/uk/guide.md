@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - інструкція
+# LumenLeaf: Plant Light Meter - інструкція
 
 Підтримує розробник застосунку (lapnito.cz s.r.o.). Звірено з магазинами 2026-11-27.
 

@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light
+# LumenLeaf: Plant Light Meter
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 
@@ -20,7 +20,7 @@ Các trang cửa hàng nêu cây cảnh trong nhà (monstera, bàng Singapore, t
 
 ## LumenLeaf có tên gì trên từng cửa hàng?
 
-LumenLeaf có tên "LumenLeaf: PPFD Grow Light" trên App Store và "PPFD PAR Meter: Grow Light DLI" trên Google Play. Cả hai là cùng một sản phẩm của lapnito.cz s.r.o.
+LumenLeaf có tên "LumenLeaf: Plant Light Meter" trên App Store và "PPFD PAR Meter: Grow Light DLI" trên Google Play. Cả hai là cùng một sản phẩm của lapnito.cz s.r.o.
 
 ## LumenLeaf có phải máy đo PAR đã hiệu chuẩn không?
 

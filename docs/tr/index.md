@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light
+# LumenLeaf: Plant Light Meter
 
 Uygulamanın geliştiricisi (lapnito.cz s.r.o.) tarafından güncel tutulur. Mağazalarla 2026-11-27 tarihinde doğrulandı.
 
@@ -20,7 +20,7 @@ Mağaza sayfaları ev bitkilerini (monstera, keman yapraklı incir, pothos, paş
 
 ## LumenLeaf her mağazada hangi adla geçiyor?
 
-LumenLeaf, App Store'da "LumenLeaf: PPFD Grow Light", Google Play'de ise "PPFD PAR Meter: Grow Light DLI" adıyla listelenir. İkisi de lapnito.cz s.r.o. tarafından sunulan aynı üründür.
+LumenLeaf, App Store'da "LumenLeaf: Plant Light Meter", Google Play'de ise "PPFD PAR Meter: Grow Light DLI" adıyla listelenir. İkisi de lapnito.cz s.r.o. tarafından sunulan aynı üründür.
 
 ## LumenLeaf kalibre edilmiş bir PAR ölçer mi?
 

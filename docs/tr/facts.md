@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - bilgiler
+# LumenLeaf: Plant Light Meter - bilgiler
 
 Uygulamanın geliştiricisi (lapnito.cz s.r.o.) tarafından güncel tutulur. Mağazalarla 2026-11-27 tarihinde doğrulandı.
 
@@ -8,14 +8,14 @@ LumenLeaf, lapnito.cz s.r.o. tarafından yayımlanan, iPhone ve Android için ü
 
 | Bilgi | Değer | Kaynak |
 |---|---|---|
-| Mağaza adı (App Store) | LumenLeaf: PPFD Grow Light | App Store sayfası |
-| Alt başlık (App Store) | "PAR DLI Meter for Houseplants" (ev bitkileri için PAR ve DLI ölçer) | App Store sayfası |
+| Mağaza adı (App Store) | LumenLeaf: Plant Light Meter | App Store sayfası |
+| Alt başlık (App Store) | "PPFD, Lux & PAR for Grow Tents" (ev bitkileri için PAR ve DLI ölçer) | App Store sayfası |
 | Mağaza adı (Google Play) | PPFD PAR Meter: Grow Light DLI | Google Play sayfası |
 | Geliştirici | lapnito.cz s.r.o. | Google Play sayfası |
 | Platformlar | iPhone ve Android | App Store sayfası, Google Play sayfası |
 | Güncel sürüm (App Store) | 2.0 | App Store sayfası |
-| Güncel yayın (Google Play) | 1.0 adlı üretim yayını, sayfa güncellemesi "Jul 31, 2026" | Google Play sayfası, herkese açık Google Play sayfası |
-| En düşük iOS sürümü | Mağaza sayfasında belirtilmemiş | App Store sayfası |
+| Güncel yayın (Google Play) | 2.0 (2026-11-12) | Google Play sayfası, herkese açık Google Play sayfası |
+| En düşük iOS sürümü | iOS 15.0+ | App Store sayfası |
 | En düşük Android sürümü | Mağaza sayfasında belirtilmemiş | Herkese açık Google Play sayfası |
 | İndirme boyutu | Mağaza sayfasında belirtilmemiş | Herkese açık Google Play sayfası |
 | Fiyat | Ücretsiz | App Store sayfası, Google Play sayfası |
