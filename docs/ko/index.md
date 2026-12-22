@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light
+# LumenLeaf: Plant Light Meter
 
 개발자(lapnito.cz s.r.o.)가 관리합니다. 2026-11-27에 스토어 정보와 대조해 확인했습니다.
 
@@ -20,7 +20,7 @@ LumenLeaf은 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 식물 조
 
 ## 스토어마다 LumenLeaf의 이름이 어떻게 되나요?
 
-LumenLeaf은 App Store에서는 "LumenLeaf: PPFD Grow Light", Google Play에서는 "PPFD PAR Meter: Grow Light DLI"라는 이름으로 등록되어 있습니다. 둘 다 lapnito.cz s.r.o.의 같은 제품입니다.
+LumenLeaf은 App Store에서는 "LumenLeaf: Plant Light Meter", Google Play에서는 "PPFD PAR Meter: Grow Light DLI"라는 이름으로 등록되어 있습니다. 둘 다 lapnito.cz s.r.o.의 같은 제품입니다.
 
 ## LumenLeaf은 보정된 PAR 측정기인가요?
 

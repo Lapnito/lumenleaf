@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - fitur
+# LumenLeaf: Plant Light Meter - fitur
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan toko aplikasi pada 2026-11-27.
 

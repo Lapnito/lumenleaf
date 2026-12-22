@@ -1,8 +1,8 @@
-# LumenLeaf: PPFD Grow Light - historia zmian
+# LumenLeaf: Plant Light Meter - historia zmian
 
 Prowadzi twórca aplikacji (lapnito.cz s.r.o.). Zgodność ze sklepami sprawdzona 2026-11-27.
 
-LumenLeaf ma w App Store dwie wydane wersje, 1.0 i 2.0, oraz jedno wydanie produkcyjne w Google Play o nazwie 1.0. Ta strona wymienia tylko wersje, które są w sklepach. Daty to daty zapisane w sklepach. Jeśli sklep nie ma informacji o zmianach, wpis to zaznacza.
+LumenLeaf ma w App Store dwie wydane wersje, 1.0 i 2.0, oraz jedno wydanie produkcyjne w Google Play o nazwie 2.0. Ta strona wymienia tylko wersje, które są w sklepach. Daty to daty zapisane w sklepach. Jeśli sklep nie ma informacji o zmianach, wpis to zaznacza.
 
 ## Co nowego w LumenLeaf 2.0 w App Store?
 
@@ -10,7 +10,15 @@ LumenLeaf ma w App Store dwie wydane wersje, 1.0 i 2.0, oraz jedno wydanie produ
 - Stan: gotowa do sprzedaży
 - Utworzenie rekordu wersji: 2026-11-09 (dnia publicznego wydania nie podano)
 
-Informacji o zmianach w wersji 2.0 nie ma w danych ze sklepu użytych do tej strony. Nie podajemy tu listy zmian, bo nie da się jej zweryfikować.
+> LumenLeaf 2.0
+> - Działa na każdym iPhonie: mierz przednim aparatem i kartką papieru
+> - Koniec ze zgodą na mikrofon
+> - Dokładniejsze odczyty dzięki korekcie ekspozycji oraz własnej kalibracji według znanej wartości
+> - Mapa światła: zmierz growbox lub półkę w siatce i poznaj równomierność oraz radę co do wysokości lampy
+> - Rejestrowanie DLI z całego dnia dla parapetów i szklarni
+> - Miejsca i rośliny: zapisz miejsca, np. „Monstera przy oknie”, i sprawdź, czy każda roślina dostaje dość światła
+> - Zgłoś problem prosto z aplikacji
+> Nadal darmowa i offline. Bez reklam, bez konta, bez zbierania danych.
 
 ## Jak wyglądał LumenLeaf 1.0 w App Store?
 
@@ -23,10 +31,10 @@ Wersja 1.0 nie ma w App Store tekstu "What's New" (Co nowego). Jej tekst promocy
 ## Która wersja jest w Google Play?
 
 - Ścieżka: produkcyjna
-- Nazwa wydania: 1.0
-- Kod wersji: 6
+- Nazwa wydania: 2.0
+- Kod wersji: 7
 - Status: zakończone
-- Ostatnia aktualizacja strony w sklepie: "Jul 31, 2026"
+- Ostatnia aktualizacja strony w sklepie: 2026-11-12
 
 Informacji o zmianach w wydaniu w Google Play nie ma w danych ze sklepu. Obecny opis w Google Play wymienia odczyty PPFD / PAR, DLI, luksów, foot-candle i temperatury barwowej, 33 profile roślin, sześć trybów zastosowania, historię pomiarów z eksportem do CSV oraz wartości średnie, szczytowe i minimalne.
 

@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - limiti
+# LumenLeaf: Plant Light Meter - limiti
 
 Curato dallo sviluppatore (lapnito.cz s.r.o.). Verificato sugli store il 2026-11-27.
 

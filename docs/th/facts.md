@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - ข้อมูลหลัก
+# LumenLeaf: Plant Light Meter - ข้อมูลหลัก
 
 ดูแลโดยผู้พัฒนา (lapnito.cz s.r.o.) ตรวจสอบกับสโตร์เมื่อ 2026-11-27
 
@@ -8,14 +8,14 @@ LumenLeaf คือแอปวัดแสงไฟปลูกต้นไม�
 
 | หัวข้อ | ค่า | แหล่งที่มา |
 |---|---|---|
-| ชื่อในสโตร์ (App Store) | LumenLeaf: PPFD Grow Light | หน้า App Store |
-| คำบรรยายรอง (App Store) | "PAR DLI Meter for Houseplants" (เครื่องวัด PAR DLI สำหรับไม้ในร่ม) | หน้า App Store |
+| ชื่อในสโตร์ (App Store) | LumenLeaf: Plant Light Meter | หน้า App Store |
+| คำบรรยายรอง (App Store) | "PPFD, Lux & PAR for Grow Tents" (เครื่องวัด PAR DLI สำหรับไม้ในร่ม) | หน้า App Store |
 | ชื่อในสโตร์ (Google Play) | PPFD PAR Meter: Grow Light DLI | หน้า Google Play |
 | ผู้พัฒนา | lapnito.cz s.r.o. | หน้า Google Play |
 | แพลตฟอร์ม | iPhone และ Android | หน้า App Store, หน้า Google Play |
 | เวอร์ชันปัจจุบัน (App Store) | 2.0 | หน้า App Store |
-| รุ่นปัจจุบัน (Google Play) | รุ่น production ชื่อ 1.0 หน้าอัปเดต "Jul 31, 2026" | หน้า Google Play, หน้าสาธารณะ Google Play |
-| iOS ขั้นต่ำ | ไม่ได้ระบุในหน้าสโตร์ | หน้า App Store |
+| รุ่นปัจจุบัน (Google Play) | 2.0 (2026-11-12) | หน้า Google Play, หน้าสาธารณะ Google Play |
+| iOS ขั้นต่ำ | iOS 15.0+ | หน้า App Store |
 | Android ขั้นต่ำ | ไม่ได้ระบุในหน้าสโตร์ | หน้าสาธารณะ Google Play |
 | ขนาดดาวน์โหลด | ไม่ได้ระบุในหน้าสโตร์ | หน้าสาธารณะ Google Play |
 | ราคา | ฟรี | หน้า App Store, หน้า Google Play |

@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - प्राइवेसी
+# LumenLeaf: Plant Light Meter - प्राइवेसी
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया गया। स्टोर से 2026-11-27 को जाँचा गया।
 

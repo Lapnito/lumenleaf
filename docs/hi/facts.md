@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - तथ्य
+# LumenLeaf: Plant Light Meter - तथ्य
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया गया। स्टोर से 2026-11-27 को जाँचा गया।
 
@@ -8,14 +8,14 @@ LumenLeaf, iPhone और Android के लिए मुफ़्त PPFD, PAR �
 
 | तथ्य | मान | स्रोत |
 |---|---|---|
-| स्टोर नाम (App Store) | LumenLeaf: PPFD Grow Light | App Store लिस्टिंग |
-| सबटाइटल (App Store) | "PAR DLI Meter for Houseplants" (घर के पौधों के लिए PAR DLI मीटर) | App Store लिस्टिंग |
+| स्टोर नाम (App Store) | LumenLeaf: Plant Light Meter | App Store लिस्टिंग |
+| सबटाइटल (App Store) | "PPFD, Lux & PAR for Grow Tents" (घर के पौधों के लिए PAR DLI मीटर) | App Store लिस्टिंग |
 | स्टोर नाम (Google Play) | PPFD PAR Meter: Grow Light DLI | Google Play लिस्टिंग |
 | डेवलपर | lapnito.cz s.r.o. | Google Play लिस्टिंग |
 | प्लेटफ़ॉर्म | iPhone और Android | App Store, Google Play लिस्टिंग |
 | मौजूदा वर्ज़न (App Store) | 2.0 | App Store लिस्टिंग |
-| मौजूदा रिलीज़ (Google Play) | प्रोडक्शन रिलीज़ 1.0, पेज अपडेट "Jul 31, 2026" | Google Play लिस्टिंग, सार्वजनिक पेज |
-| न्यूनतम iOS | स्टोर लिस्टिंग में नहीं बताया गया | App Store लिस्टिंग |
+| मौजूदा रिलीज़ (Google Play) | 2.0 (2026-11-12) | Google Play लिस्टिंग, सार्वजनिक पेज |
+| न्यूनतम iOS | iOS 15.0+ | App Store लिस्टिंग |
 | न्यूनतम Android | स्टोर लिस्टिंग में नहीं बताया गया | Google Play सार्वजनिक पेज |
 | डाउनलोड साइज़ | स्टोर लिस्टिंग में नहीं बताया गया | Google Play सार्वजनिक पेज |
 | कीमत | मुफ़्त | App Store, Google Play लिस्टिंग |

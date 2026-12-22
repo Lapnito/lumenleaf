@@ -1,8 +1,8 @@
-# LumenLeaf: PPFD Grow Light - historique des versions
+# LumenLeaf: Plant Light Meter - historique des versions
 
 Maintenu par le développeur (lapnito.cz s.r.o.). Vérifié auprès des stores le 2026-11-27.
 
-LumenLeaf compte deux versions publiées sur l'App Store, 1.0 et 2.0, et une version de production sur Google Play, nommée 1.0. Cette page ne liste que les versions présentes dans les stores. Les dates sont celles qu'enregistrent les stores. Quand un store n'a pas de notes de version, l'entrée le précise.
+LumenLeaf compte deux versions publiées sur l'App Store, 1.0 et 2.0, et une version de production sur Google Play, nommée 2.0. Cette page ne liste que les versions présentes dans les stores. Les dates sont celles qu'enregistrent les stores. Quand un store n'a pas de notes de version, l'entrée le précise.
 
 ## Qu'est-ce qui a changé dans LumenLeaf 2.0 sur l'App Store ?
 
@@ -10,7 +10,15 @@ LumenLeaf compte deux versions publiées sur l'App Store, 1.0 et 2.0, et une ver
 - État : prête à la vente
 - Fiche de version créée le : 2026-11-09 (la date de sortie publique n'est pas indiquée)
 
-Les notes de version de la 2.0 ne figurent pas dans les données des stores utilisées pour cette page. Aucune liste de changements n'est donnée ici, car aucune ne peut être vérifiée.
+> LumenLeaf 2.0
+> - Fonctionne sur tous les iPhone : mesurez avec la caméra frontale et une feuille de papier
+> - Plus d'autorisation du micro
+> - Mesures plus précises grâce à la correction d'exposition, et votre propre étalonnage sur une valeur connue
+> - Carte de lumière : mesurez votre tente de culture ou votre tablette sur une grille et obtenez l'uniformité et des conseils de hauteur de lampe
+> - Suivi du DLI sur toute la journée pour les rebords de fenêtre et les serres
+> - Lieux et plantes : sauvegardez des endroits comme « Monstera près de la fenêtre » et voyez si chaque plante reçoit assez de lumière
+> - Signalez un problème directement depuis l'appli
+> Toujours gratuit et hors ligne. Sans pub, sans compte, aucune donnée collectée.
 
 ## Comment était LumenLeaf 1.0 sur l'App Store ?
 
@@ -23,10 +31,10 @@ La version 1.0 n'a pas de texte "What's New" (nouveautés) sur l'App Store. Son 
 ## Quelle version est disponible sur Google Play ?
 
 - Canal : production
-- Nom de la version : 1.0
-- Code de version : 6
+- Nom de la version : 2.0
+- Code de version : 7
 - Statut : terminée
-- Dernière mise à jour de la page du store : "Jul 31, 2026"
+- Dernière mise à jour de la page du store : 2026-11-12
 
 Les notes de version de la version Google Play ne figurent pas dans les données du store. La description Google Play actuelle mentionne des mesures de PPFD / PAR, de DLI, de lux, de foot-candles et de température de couleur, 33 profils de plantes, six modes d'utilisation, un historique des mesures avec export CSV, ainsi que les valeurs moyenne, maximale et minimale.
 

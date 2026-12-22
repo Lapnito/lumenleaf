@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - วิธีใช้
+# LumenLeaf: Plant Light Meter - วิธีใช้
 
 ดูแลโดยผู้พัฒนา (lapnito.cz s.r.o.) ตรวจสอบกับสโตร์เมื่อ 2026-11-27
 

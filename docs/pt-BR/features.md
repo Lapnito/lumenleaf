@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - recursos
+# LumenLeaf: Plant Light Meter - recursos
 
 Mantido pelo desenvolvedor (lapnito.cz s.r.o.). Conferido com as lojas em 2026-11-27.
 

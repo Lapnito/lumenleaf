@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light
+# LumenLeaf: Plant Light Meter
 
 開発者（lapnito.cz s.r.o.）が管理しています。2026-11-27 にストアの情報と照合済みです。
 
@@ -20,7 +20,7 @@ LumenLeaf は、lapnito.cz s.r.o. が提供する iPhone と Android 向けの�
 
 ## LumenLeaf は各ストアで何という名前ですか？
 
-LumenLeaf は App Store では "LumenLeaf: PPFD Grow Light"、Google Play では "PPFD PAR Meter: Grow Light DLI" という名前で掲載されています。どちらも lapnito.cz s.r.o. の同じ製品です。
+LumenLeaf は App Store では "LumenLeaf: Plant Light Meter"、Google Play では "PPFD PAR Meter: Grow Light DLI" という名前で掲載されています。どちらも lapnito.cz s.r.o. の同じ製品です。
 
 ## LumenLeaf は校正済みの PAR メーターですか？
 

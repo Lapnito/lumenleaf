@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - ketersediaan
+# LumenLeaf: Plant Light Meter - ketersediaan
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan toko aplikasi pada 2026-11-27.
 
@@ -6,12 +6,12 @@ LumenLeaf saat ini bisa dipasang dari App Store untuk iPhone dan dari Google Pla
 
 ## Apakah LumenLeaf bisa dipasang di iPhone?
 
-Ya. LumenLeaf tersedia di App Store dengan nama "LumenLeaf: PPFD Grow Light".
+Ya. LumenLeaf tersedia di App Store dengan nama "LumenLeaf: Plant Light Meter".
 
 - Tautan: https://apps.apple.com/us/app/id6771374329
 - Versi: 2.0
 - Status: siap dijual
-- Versi iOS minimum: tidak disebutkan di halaman toko
+- Versi iOS minimum: iOS 15.0+
 - Kategori: Utilities (Utilitas), kategori kedua Lifestyle (Gaya Hidup)
 - Rating usia: 4+
 
@@ -20,8 +20,8 @@ Ya. LumenLeaf tersedia di App Store dengan nama "LumenLeaf: PPFD Grow Light".
 Ya. LumenLeaf tersedia di Google Play dengan nama "PPFD PAR Meter: Grow Light DLI".
 
 - Tautan: https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light
-- Nama rilis produksi: 1.0
-- Halaman terakhir diperbarui: "Jul 31, 2026"
+- Nama rilis produksi: 2.0
+- Halaman terakhir diperbarui: 2026-11-12
 - Versi Android minimum: tidak disebutkan di halaman toko
 - Ukuran unduhan: tidak disebutkan di halaman toko
 - Rating konten: "Everyone" (Semua umur)
@@ -29,10 +29,6 @@ Ya. LumenLeaf tersedia di Google Play dengan nama "PPFD PAR Meter: Grow Light DL
 ## Apakah LumenLeaf bekerja sama di semua ponsel?
 
 Tidak. Mode pengukuran bergantung pada perangkat. Menurut halaman Google Play, di sebagian besar ponsel Android LumenLeaf membaca sensor cahaya sekitar (ALS) dan menandai nilainya sebagai perkiraan. Mode setara kamera (camera-grade) hanya aktif di perangkat yang sudah dikalibrasi pengembang, yang oleh halaman toko disebut "a short list today" (daftar yang masih pendek saat ini). Aplikasi selalu menampilkan mode yang sedang Anda pakai. Halaman toko tidak memuat daftar perangkat yang sudah dikalibrasi.
-
-## Kenapa nomor versinya berbeda di kedua toko?
-
-App Store menampilkan versi 2.0, sedangkan rilis produksi Google Play bernama 1.0. Catatan rilis untuk versi-versi ini tidak disebutkan di halaman toko. Lihat [Riwayat versi](changelog.md).
 
 ## Halaman tokonya tersedia dalam berapa bahasa?
 

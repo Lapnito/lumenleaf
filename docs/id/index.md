@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light
+# LumenLeaf: Plant Light Meter
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan toko aplikasi pada 2026-11-27.
 
@@ -20,7 +20,7 @@ Halaman toko menyebutkan tanaman hias dalam ruangan (monstera, biola cantik/fidd
 
 ## Apa nama LumenLeaf di masing-masing toko?
 
-LumenLeaf terdaftar sebagai "LumenLeaf: PPFD Grow Light" di App Store dan sebagai "PPFD PAR Meter: Grow Light DLI" di Google Play. Keduanya adalah produk yang sama dari lapnito.cz s.r.o.
+LumenLeaf terdaftar sebagai "LumenLeaf: Plant Light Meter" di App Store dan sebagai "PPFD PAR Meter: Grow Light DLI" di Google Play. Keduanya adalah produk yang sama dari lapnito.cz s.r.o.
 
 ## Apakah LumenLeaf alat ukur PAR yang terkalibrasi?
 

@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - ข้อจำกัด
+# LumenLeaf: Plant Light Meter - ข้อจำกัด
 
 ดูแลโดยผู้พัฒนา (lapnito.cz s.r.o.) ตรวจสอบกับสโตร์เมื่อ 2026-11-27
 

@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - feiten
+# LumenLeaf: Plant Light Meter - feiten
 
 Onderhouden door de ontwikkelaar (lapnito.cz s.r.o.). Gecontroleerd in de stores op 2026-11-27.
 
@@ -8,14 +8,14 @@ LumenLeaf is een gratis PPFD-, PAR- en DLI-meter voor kweeklicht op iPhone en An
 
 | Feit | Waarde | Bron |
 |---|---|---|
-| Naam in de store (App Store) | LumenLeaf: PPFD Grow Light | App Store-vermelding |
-| Ondertitel (App Store) | "PAR DLI Meter for Houseplants" (PAR- en DLI-meter voor kamerplanten) | App Store-vermelding |
+| Naam in de store (App Store) | LumenLeaf: Plant Light Meter | App Store-vermelding |
+| Ondertitel (App Store) | "PPFD, Lux & PAR for Grow Tents" (PAR- en DLI-meter voor kamerplanten) | App Store-vermelding |
 | Naam in de store (Google Play) | PPFD PAR Meter: Grow Light DLI | Google Play-vermelding |
 | Ontwikkelaar | lapnito.cz s.r.o. | Google Play-vermelding |
 | Platforms | iPhone en Android | App Store-vermelding, Google Play-vermelding |
 | Huidige versie (App Store) | 2.0 | App Store-vermelding |
-| Huidige release (Google Play) | Productierelease met de naam 1.0, pagina bijgewerkt op "Jul 31, 2026" | Google Play-vermelding, openbare Google Play-pagina |
-| Minimale iOS-versie | Niet vermeld in de storevermelding | App Store-vermelding |
+| Huidige release (Google Play) | 2.0 (2026-11-12) | Google Play-vermelding, openbare Google Play-pagina |
+| Minimale iOS-versie | iOS 15.0+ | App Store-vermelding |
 | Minimale Android-versie | Niet vermeld in de storevermelding | Openbare Google Play-pagina |
 | Downloadgrootte | Niet vermeld in de storevermelding | Openbare Google Play-pagina |
 | Prijs | Gratis | App Store-vermelding, Google Play-vermelding |

@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - конфиденциальность
+# LumenLeaf: Plant Light Meter - конфиденциальность
 
 Поддерживает разработчик приложения (lapnito.cz s.r.o.). Сверено с магазинами 2026-11-27.
 

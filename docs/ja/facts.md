@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - 基本情報
+# LumenLeaf: Plant Light Meter - 基本情報
 
 開発者（lapnito.cz s.r.o.）が管理しています。2026-11-27 にストアの情報と照合済みです。
 
@@ -8,14 +8,14 @@ LumenLeaf は、lapnito.cz s.r.o. が公開している iPhone と Android 向�
 
 | 項目 | 内容 | 出典 |
 |---|---|---|
-| ストアでの名前（App Store） | LumenLeaf: PPFD Grow Light | App Store の掲載情報 |
-| サブタイトル（App Store） | "PAR DLI Meter for Houseplants"（観葉植物向け PAR・DLI メーター） | App Store の掲載情報 |
+| ストアでの名前（App Store） | LumenLeaf: Plant Light Meter | App Store の掲載情報 |
+| サブタイトル（App Store） | "PPFD, Lux & PAR for Grow Tents"（観葉植物向け PAR・DLI メーター） | App Store の掲載情報 |
 | ストアでの名前（Google Play） | PPFD PAR Meter: Grow Light DLI | Google Play の掲載情報 |
 | 開発者 | lapnito.cz s.r.o. | Google Play の掲載情報 |
 | 対応プラットフォーム | iPhone と Android | App Store の掲載情報、Google Play の掲載情報 |
 | 現在のバージョン（App Store） | 2.0 | App Store の掲載情報 |
-| 現在のリリース（Google Play） | 製品版リリース名 1.0、ページ更新日 "Jul 31, 2026" | Google Play の掲載情報、Google Play の公開ページ |
-| 対応 iOS の最低バージョン | ストアの掲載情報に記載なし | App Store の掲載情報 |
+| 現在のリリース（Google Play） | 2.0 (2026-11-12) | Google Play の掲載情報、Google Play の公開ページ |
+| 対応 iOS の最低バージョン | iOS 15.0+ | App Store の掲載情報 |
 | 対応 Android の最低バージョン | ストアの掲載情報に記載なし | Google Play の公開ページ |
 | ダウンロードサイズ | ストアの掲載情報に記載なし | Google Play の公開ページ |
 | 価格 | 無料 | App Store の掲載情報、Google Play の掲載情報 |

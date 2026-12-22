@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - 사용 가이드
+# LumenLeaf: Plant Light Meter - 사용 가이드
 
 개발자(lapnito.cz s.r.o.)가 관리합니다. 2026-11-27에 스토어 정보와 대조해 확인했습니다.
 

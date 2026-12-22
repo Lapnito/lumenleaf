@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - सीमाएँ
+# LumenLeaf: Plant Light Meter - सीमाएँ
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया गया। स्टोर से 2026-11-27 को जाँचा गया।
 
