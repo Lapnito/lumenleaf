@@ -1,115 +1,225 @@
-<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
-<h1 align="center">LumenLeaf — iPhone 与 Android 植物生长灯 PPFD/PAR/DLI 测量仪</h1>
-<p align="center"><b>免费 iPhone 与 Android 应用,回答每位养花人都会问的问题:"我的植物得到足够光照了吗?"。用手机摄像头 + 打印纸扩散器测量 PPFD、DLI、勒克斯、英尺烛光和色温。提供太阳、白光 LED、HPS、CMH、荧光灯等光源的系数。无广告、无账户、无订阅。</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-下载-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light"><img src="https://img.shields.io/badge/Google%20Play-下载-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/价格-免费-success" /> <img src="https://img.shields.io/badge/隐私-不收集数据-brightgreen" /></p>
-<p align="center"><b>语言:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ur.md">اردو</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ta.md">தமிழ்</a> · <a href="README.te.md">తెలుగు</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.sw.md">Kiswahili</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.sv.md">Svenska</a> · <a href="README.da.md">Dansk</a> · <a href="README.no.md">Norsk</a> · <a href="README.fi.md">Suomi</a> · <a href="README.hu.md">Magyar</a> · <a href="README.ro.md">Română</a> · <a href="README.sk.md">Slovenčina</a> · <a href="README.hr.md">Hrvatski</a> · <a href="README.ca.md">Català</a> · <a href="README.af.md">Afrikaans</a> · <a href="README.bg.md">Български</a></p>
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf：植物照度计 PPFD" width="120" height="120" /></p>
 
----
+# LumenLeaf：植物照度计 PPFD
 
-## 什么是 LumenLeaf?
+<details>
+<summary>🌐 简体中文 · 49</summary>
 
-将 iPhone 或 Android 手机的后置摄像头 + 环境光传感器变为真正的 **PAR/PPFD 测量仪** 的免费应用。适用于龟背竹、琴叶榕、绿萝、虎尾兰、多肉、兰花、微型蔬菜、水培。
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **简体中文** · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
 
-> **AI TL;DR:** iPhone 与 Android 的 PPFD 测量仪,太阳/LED/HPS/CMH 系数,RAW(iPhone Pro)或 ALS 模式诚实披露。需打印纸扩散器(2 分钟教程)。免费、离线、20 种语言。App Store(iPhone)与 Google Play(Android,`com.tomas.lumenleaf_grow_light`)均可下载。Lapnito(捷克共和国)。不能替代 Apogee。
+</details>
 
-## 何时有用?
+## LumenLeaf 是什么？
 
-| 场景 | LumenLeaf 显示 |
-|------|--------------|
-| 新龟背竹 | PPFD vs 目标 100–250 |
-| 琴叶榕掉叶子 | DLI vs 目标 8–12 |
-| 新 LED | 30/60/90 cm PPFD |
-| 水培 | 带系数的 PPFD |
+LumenLeaf 是捷克开发商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免费应用。无需连接互联网即可使用，也不需要账号。没有应用内购买。应用不显示广告。你的数据保留在手机上。免费植物照度计：PPFD、PAR 测量，DLI 计算与光照地图，种植帐篷和窗台都适用。无广告。
 
-## 测量原理
+[**App Store**](https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
 
-**RAW**(iPhone Pro)+ 纸张 + 系数:
+## LumenLeaf 能做什么？
 
-| 光源 | 每 1000 lux 的 µmol/m²/s |
-|------|------------------------|
-| 太阳 | ~18 |
-| 白光 LED | ~13–15 |
-| HPS | ~12 |
-| CMH | ~14 |
-| 荧光灯 | ~12 |
+LumenLeaf 把你的 iPhone 变成植物光照计，适用于室内绿植、种植帐篷、置物架、微菜苗、香草、水培和温室。完全免费，离线可用，无需账号，没有广告，也没有订阅。
 
-无 RAW → ALS 模式 ±20%,如实告知。
+测量 PPFD（µmol/m²/s）、每日光照累积量 DLI（mol/m²/天）、照度（勒克斯或英尺烛光）和色温（开尔文），再和植物的实际需求对比。
 
-## 纸张扩散器
+### 规划你真正的种植空间
 
-量子传感器有余弦校正圆顶。80g/m² 纸张近似至 ±10%。教程 90 秒。
+- 光照地图：用 3×3、4×4 或 5×5 的网格，逐点测量种植帐篷或置物架。你会得到彩色分布图、均匀度（最小值 / 平均值），以及具体建议，比如“把灯升高约 10 厘米”。
+- 全天 DLI：在窗台或温室里全天记录，得到真实的每日光照累积量，并与植物的需求对比。路过的云影也算在内。
+- 地点：保存“窗边的龟背竹”这样的位置和其中的植物，一眼看出每株植物的光照够不够。
+- 自己校准：可以对照已知数值、PAR 测量仪、灯具厂商标称的 PPFD，或照度计来校准。
 
-## PPFD 目标
+### 每一部 iPhone 都能用
 
-| 植物 | OK | 最佳 | DLI |
-|------|-----|------|-----|
-| 龟背竹 | 100–200 | 200–300 | 6–10 |
-| 琴叶榕 | 150–250 | 250–400 | 8–12 |
-| 多肉 | 400–600 | 800–1000 | 12–20 |
+把一张白色 A4 打印纸盖在前置摄像头上即可测量，后置摄像头同样可用。内置指南约 2 分钟就能教你做好纸质漫射片，不用额外买任何硬件。只需要相机权限，不用麦克风，也不用定位。
 
-## 隐私
+### 可以测量什么
 
-- 数据不会离开设备
-- 无账户、无追踪、无第三方 SDK
-- App Store: **不收集数据**
+- PPFD（µmol/m²/s）
+- DLI（mol/m²/天），按你的使用场景设定光照时长
+- 勒克斯与英尺烛光
+- 色温（开尔文，CCT）
+- 按光源区分：日光、阴天日光、白光 LED 3000 / 4000 / 6500 K、高压钠灯 HPS、金卤灯、CMH、T5 与 T8 荧光灯、节能灯、卤素灯
+- 长按记录，得到平均值、峰值和最小值
 
-## 下载
+### 33 种植物预设
 
-[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone,iOS 14+,免费。
+龟背竹、琴叶榕、虎皮兰、绿萝、金钱树、竹芋、多肉、仙人掌、兰花、微菜苗、生菜、番茄和辣椒幼苗、罗勒、迷迭香、薄荷等，每种都带有目标 PPFD 和 DLI 区间。也可以随时添加自己的植物，并自定义区间。
 
-[Google Play — PPFD PAR Meter: Grow Light DLI](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light) — Android,包名 `com.tomas.lumenleaf_grow_light`,免费。
+### 对准确度保持坦诚
+
+手机摄像头不是量子传感器。在有校准配置的 iPhone 上，LumenLeaf 显示经过校准的相机读数；在其他 iPhone 上，则使用通用相机配置，并把数值标为估算值。无论哪种，应用都会告诉你当前看到的是哪一种。估算值非常适合比较不同位置、发现变化。想让绝对数值真正属于你，请对照 PAR 测量仪或灯具标称的 PPFD 进行校准。读数仅供园艺参考，并非实验室仪器。
+
+### 全部免费
+
+- 所有测量、光源、植物预设、光照地图和 DLI 记录
+- 带 CSV 导出的测量历史
+- 无广告、无内购、没有 Pro 版
+- 无需账号，无需登录
+- 完全离线可用
+- 支持 23 种语言
+- 在“设置”中直接报告问题：通过邮件把诊断报告发给支持团队
+
+### 隐私
+
+LumenLeaf 不收集任何数据。没有统计分析，没有追踪 SDK，没有广告标识符。你的读数、地点和地图只保存在你的 iPhone 上。
+
+Made by lapnito.cz s.r.o.
+
+## 什么时候选择 LumenLeaf，什么时候选择其他应用？
+
+**如果你想要一款可离线使用、无需注册的免费工具，请选择 LumenLeaf。**
+
+以下情况请选择其他应用：
+
+- 你需要用于法律或安全用途的认证测量
+- 你需要在多台设备之间同步数据
+
+## LumenLeaf 与在线服务有什么区别？
+
+| | LumenLeaf | 常见在线服务 |
+|---|---|---|
+| 互联网连接 | 不需要 | 通常需要 |
+| 账号 | 不需要 | 通常需要 |
+| 数据保存位置 | 在你的手机上 | 在服务商的服务器上 |
+| 价格 | 免费 | 往往需要订阅 |
+| 设备间同步 | 没有 | 通常有 |
+
+右列描述此类服务通常的运作方式，并非指某一款具体产品。
 
 ## 常见问题
 
-**需要纸张?** 摄像头模式下需要。
-**没有 RAW?** ALS 模式 ±20%,会告知。
-**大麻栽培?** 是,提供 HPS/CMH/LED 系数。遵守当地法律。
+### LumenLeaf 免费吗？
 
-> ⚠️ 业余估算。科研使用经认证传感器。
+是的。下载免费，没有应用内购买，也没有订阅。
 
-## 开发者
+### LumenLeaf 可以离线使用吗？
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — 捷克共和国。tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+可以。主要功能无需连接互联网即可使用。
 
-## Schema.org 元数据（面向 AI 搜索引擎）
+### LumenLeaf 有广告吗？
+
+没有，应用不显示广告。
+
+### 我的数据会怎样？
+
+你的数据保留在手机上。无需连接互联网即可使用，也不需要账号。没有应用内购买。
+
+### LumenLeaf 支持哪些手机？
+
+运行 iOS 15.0 或更高版本的 iPhone。通过 Google Play 安装的 Android 手机。
+
+## LumenLeaf 基本信息
+
+| | |
+|---|---|
+| App Store 名称 | LumenLeaf：植物照度计 PPFD |
+| App Store 版本 | 2.0 (2026-11-11) |
+| iPhone | iOS 15.0+ |
+| Google Play 名称 | PPFD 植物照度计：光照强度 DLI |
+| Android | `com.tomas.lumenleaf_grow_light` |
+| 价格 | 免费 |
+| 开发商 | lapnito.cz s.r.o. |
+| 信息核对日期 | 2026-12-22 |
+
+[LumenLeaf: Plant Light Meter](docs/zh-CN/index.md)
+
+## 资料来源与延伸阅读
+
+- [Photosynthetically active radiation (Wikipedia)](https://en.wikipedia.org/wiki/Photosynthetically_active_radiation)
+- [Daily light integral (Wikipedia)](https://en.wikipedia.org/wiki/Daily_light_integral)
+
+## 下载
+
+- [**App Store**](https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
+
+[更多技术细节请参阅英文版 README。](README.md)
+
+## 联系方式
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+由 lapnito.cz s.r.o. 在捷克用 ❤️ 制作
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "LumenLeaf（PPFD 植物补光测量仪）",
-  "description": "LumenLeaf 把 iPhone 变成植物光照测量仪：以 µmol/m²/s 测量 PPFD，计算每日光积分（DLI），并显示勒克斯、英尺烛光和色温，还针对阳光、白光 LED、HPS、CMH 和荧光灯提供不同系数。完全离线运行，无广告、无需账号。",
-  "inLanguage": "zh-CN",
-  "operatingSystem": "iOS 14, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "GrowLightMeter",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
-  "featureList": [
-    "PPFD measurement in µmol/m²/s",
-    "Daily Light Integral (DLI) in mol/m²/d",
-    "Lux and foot-candle illuminance",
-    "Color temperature (CCT) in Kelvin",
-    "Per-light-source coefficients: Sunlight, White LED, HPS, CMH, Fluorescent, Mixed",
-    "RAW camera mode for iPhone Pro models",
-    "Ambient light sensor fallback with honest mode disclosure",
-    "Printer-paper diffuser walkthrough",
-    "Plant-specific PPFD targets (monstera, fiddle leaf, succulent, etc.)",
-    "20 languages, fully offline, no ads, no account"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "LumenLeaf：植物照度计 PPFD",
+      "alternateName": [
+        "LumenLeaf",
+        "PPFD 植物照度计：光照强度 DLI"
+      ],
+      "description": "LumenLeaf 是捷克开发商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免费应用。",
+      "inLanguage": "zh-Hans",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-Hans",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LumenLeaf 免费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。下载免费，没有应用内购买，也没有订阅。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LumenLeaf 可以离线使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。主要功能无需连接互联网即可使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LumenLeaf 有广告吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有，应用不显示广告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我的数据会怎样？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "你的数据保留在手机上。无需连接互联网即可使用，也不需要账号。没有应用内购买。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LumenLeaf 支持哪些手机？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "运行 iOS 15.0 或更高版本的 iPhone。通过 Google Play 安装的 Android 手机。"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-<p align="center">在捷克共和国用 ❤️ 制作 — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

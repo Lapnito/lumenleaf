@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light
+# LumenLeaf: Plant Light Meter
 
 > LumenLeaf is a free PPFD, PAR and DLI grow light meter for iPhone and Android by lapnito.cz s.r.o. It estimates plant light with the phone's camera and ambient light sensor. No ads, no account, no subscription, works offline.
 
@@ -12,9 +12,57 @@ Limitations: docs/en/limitations.md
 Privacy: docs/en/privacy.md
 
 Important: As of 2026-11-27 LumenLeaf is publicly available on the App Store (https://apps.apple.com/us/app/id6771374329) and on Google Play (https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light).
-Important: The store names differ. App Store: "LumenLeaf: PPFD Grow Light". Google Play: "PPFD PAR Meter: Grow Light DLI".
-Important: The App Store version is 2.0. The Google Play production release is named 1.0 (page updated Jul 31, 2026). Minimum OS versions and download size are not stated in the store listings.
+Important: The store names differ. App Store: "LumenLeaf: Plant Light Meter". Google Play: "PPFD PAR Meter: Grow Light DLI".
+Important: The App Store version is 2.0. The Google Play version is 2.0 (page updated 2026-11-12). The App Store page requires iOS 15.0 or later.
 Important: LumenLeaf is free, with no ads, no in-app purchases, no subscription and no account. It works fully offline. Google Play data safety: no data collected, no data shared.
 Important: The Google Play listing states 33 plant presets and photoperiods of 12, 14, 16 or 18 hours for DLI. App languages: "20 languages" on the App Store, "23 languages" on Google Play.
 Important: On most Android phones LumenLeaf reads the ambient light sensor and labels the value an estimate. Camera-grade mode works only on devices the developer has calibrated. The store listings give no accuracy percentage.
 Important: LumenLeaf is not a calibrated research instrument and not a substitute for a certified quantum sensor. It does not measure PAR under water.
+
+## README in 45 languages
+
+- [English](README.md)
+- [Čeština](README.cs.md)
+- [Deutsch](README.de.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Italiano](README.it.md)
+- [Português (Brasil)](README.pt-BR.md)
+- [Português (Portugal)](README.pt-PT.md)
+- [Nederlands](README.nl.md)
+- [Polski](README.pl.md)
+- [Slovenčina](README.sk.md)
+- [Slovenščina](README.sl.md)
+- [Hrvatski](README.hr.md)
+- [Magyar](README.hu.md)
+- [Română](README.ro.md)
+- [Українська](README.uk.md)
+- [Русский](README.ru.md)
+- [Ελληνικά](README.el.md)
+- [Türkçe](README.tr.md)
+- [Dansk](README.da.md)
+- [Norsk bokmål](README.no.md)
+- [Svenska](README.sv.md)
+- [Suomi](README.fi.md)
+- [Català](README.ca.md)
+- [العربية](README.ar.md)
+- [עברית](README.he.md)
+- [اردو](README.ur.md)
+- [हिन्दी](README.hi.md)
+- [বাংলা](README.bn.md)
+- [मराठी](README.mr.md)
+- [ગુજરાતી](README.gu.md)
+- [ਪੰਜਾਬੀ](README.pa.md)
+- [தமிழ்](README.ta.md)
+- [తెలుగు](README.te.md)
+- [ಕನ್ನಡ](README.kn.md)
+- [മലയാളം](README.ml.md)
+- [ଓଡ଼ିଆ](README.or.md)
+- [ไทย](README.th.md)
+- [Tiếng Việt](README.vi.md)
+- [Bahasa Indonesia](README.id.md)
+- [Bahasa Melayu](README.ms.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+- [简体中文](README.zh-CN.md)
+- [繁體中文](README.zh-Hant.md)

@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - Verfügbarkeit
+# LumenLeaf: Plant Light Meter - Verfügbarkeit
 
 Gepflegt vom Entwickler (lapnito.cz s.r.o.). Mit den Stores abgeglichen am 2026-11-27.
 
@@ -6,12 +6,12 @@ LumenLeaf lässt sich heute aus dem App Store auf dem iPhone und über Google Pl
 
 ## Kann ich LumenLeaf auf dem iPhone installieren?
 
-Ja. LumenLeaf ist im App Store als "LumenLeaf: PPFD Grow Light" erhältlich.
+Ja. LumenLeaf ist im App Store als "LumenLeaf: Plant Light Meter" erhältlich.
 
 - Link: https://apps.apple.com/us/app/id6771374329
 - Version: 2.0
 - Status: zum Verkauf bereit
-- iOS-Mindestversion: im Store-Eintrag nicht angegeben
+- iOS-Mindestversion: iOS 15.0+
 - Kategorie: Utilities (Dienstprogramme), zweite Kategorie Lifestyle
 - Altersfreigabe: 4+
 
@@ -20,8 +20,8 @@ Ja. LumenLeaf ist im App Store als "LumenLeaf: PPFD Grow Light" erhältlich.
 Ja. LumenLeaf ist bei Google Play als "PPFD PAR Meter: Grow Light DLI" erhältlich.
 
 - Link: https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light
-- Name des Produktions-Release: 1.0
-- Seite zuletzt aktualisiert: "Jul 31, 2026"
+- Name des Produktions-Release: 2.0
+- Seite zuletzt aktualisiert: 2026-11-12
 - Android-Mindestversion: im Store-Eintrag nicht angegeben
 - Downloadgröße: im Store-Eintrag nicht angegeben
 - Einstufung: "Everyone" (für alle)
@@ -29,10 +29,6 @@ Ja. LumenLeaf ist bei Google Play als "PPFD PAR Meter: Grow Light DLI" erhältli
 ## Funktioniert LumenLeaf auf jedem Handy gleich?
 
 Nein. Der Messmodus hängt vom Gerät ab. Laut Google-Play-Eintrag liest LumenLeaf auf den meisten Android-Handys den Umgebungslichtsensor (ALS) aus und kennzeichnet den Wert als Schätzung. Der Kameramodus in Messqualität (camera-grade) wird nur auf Geräten aktiviert, die der Entwickler kalibriert hat. Der Eintrag nennt das "a short list today" (vorerst eine kurze Liste). Die App zeigt immer an, in welchem Modus Sie sich befinden. Die Einträge veröffentlichen die Liste der kalibrierten Geräte nicht.
-
-## Warum unterscheiden sich die Versionsnummern in den beiden Stores?
-
-Der App Store zeigt Version 2.0, das Produktions-Release bei Google Play heißt 1.0. Versionshinweise zu diesen Versionen sind im Store-Eintrag nicht angegeben. Siehe [Versionsverlauf](changelog.md).
 
 ## In wie vielen Sprachen gibt es die Store-Seiten?
 

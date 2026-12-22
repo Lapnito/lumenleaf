@@ -126,7 +126,7 @@ LumenLeaf получава (1) от задната камера в **RAW реж�
 
 [**Google Play — PPFD PAR Meter: Grow Light DLI**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
 
-iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). Безплатно.
+iPhone — iOS 15+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). Безплатно.
 
 ## Често задавани въпроси
 
@@ -141,7 +141,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
 
 ## Технологии
 
-- iOS 14+ (iPhone; за RAW се препоръчва iPhone Pro)
+- iOS 15+ (iPhone; за RAW се препоръчва iPhone Pro)
 - Android — пакет в Google Play `com.tomas.lumenleaf_grow_light`
 - RAW режим на задната камера
 - Резервен ALS режим
@@ -168,7 +168,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
   "name": "LumenLeaf (измервател на PPFD)",
   "description": "LumenLeaf превръща iPhone в светломер за растения: измерва PPFD в µmol/m²/s, изчислява дневния светлинен интеграл (DLI) и показва лукса, фут-кандела и цветна температура, с отделни коефициенти за слънце, бял LED, HPS, CMH и луминесцентно осветление. Работи офлайн, без реклами и без акаунт.",
   "inLanguage": "bg",
-  "operatingSystem": "iOS 14, Android",
+  "operatingSystem": "iOS 15, Android",
   "applicationCategory": "UtilitiesApplication",
   "applicationSubCategory": "GrowLightMeter",
   "offers": {
@@ -181,7 +181,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
     "name": "lapnito.cz s.r.o.",
     "url": "https://lapnito.cz"
   },
-  "softwareVersion": "1.0",
+  "softwareVersion": "2.0",
   "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
   "featureList": [
     "PPFD measurement in µmol/m²/s",

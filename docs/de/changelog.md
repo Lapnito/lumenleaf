@@ -1,8 +1,8 @@
-# LumenLeaf: PPFD Grow Light - Versionsverlauf
+# LumenLeaf: Plant Light Meter - Versionsverlauf
 
 Gepflegt vom Entwickler (lapnito.cz s.r.o.). Mit den Stores abgeglichen am 2026-11-27.
 
-LumenLeaf hat im App Store zwei veröffentlichte Versionen, 1.0 und 2.0, und bei Google Play ein Produktions-Release mit dem Namen 1.0. Diese Seite listet nur Versionen auf, die in den Stores sind. Die Daten sind die Daten, die in den Stores hinterlegt sind. Wo ein Store keine Versionshinweise hat, steht das beim Eintrag.
+LumenLeaf hat im App Store zwei veröffentlichte Versionen, 1.0 und 2.0, und bei Google Play ein Produktions-Release mit dem Namen 2.0. Diese Seite listet nur Versionen auf, die in den Stores sind. Die Daten sind die Daten, die in den Stores hinterlegt sind. Wo ein Store keine Versionshinweise hat, steht das beim Eintrag.
 
 ## Was ist neu in LumenLeaf 2.0 im App Store?
 
@@ -10,7 +10,15 @@ LumenLeaf hat im App Store zwei veröffentlichte Versionen, 1.0 und 2.0, und bei
 - Status: zum Verkauf bereit
 - Versionseintrag angelegt: 2026-11-09 (der Tag der öffentlichen Veröffentlichung ist nicht angegeben)
 
-Versionshinweise zu 2.0 sind in den Store-Daten, die für diese Seite genutzt wurden, nicht enthalten. Hier steht keine Liste der Änderungen, weil sich keine überprüfen lässt.
+> LumenLeaf 2.0
+> - Läuft auf jedem iPhone: miss mit der Frontkamera und einem Blatt Papier
+> - Keine Mikrofon-Berechtigung mehr
+> - Genauere Messwerte dank Belichtungskorrektur, dazu deine eigene Kalibrierung mit einem bekannten Wert
+> - Lichtkarte: Miss Growbox oder Regal im Raster und erhalte Gleichmäßigkeit und Tipps zur Lampenhöhe
+> - Ganztags-DLI für Fensterbänke und Gewächshäuser
+> - Orte und Pflanzen: Speichere Plätze wie „Monstera am Fenster“ und sieh, ob jede Pflanze genug Licht bekommt
+> - Problem melden direkt in der App
+> Weiterhin kostenlos und offline. Keine Werbung, kein Konto, keine Daten erhoben.
 
 ## Wie sah LumenLeaf 1.0 im App Store aus?
 
@@ -23,10 +31,10 @@ Version 1.0 hat im App Store keinen "What's New"-Text (Neuigkeiten). Ihr Werbete
 ## Welche Version ist bei Google Play verfügbar?
 
 - Track: Produktion
-- Release-Name: 1.0
-- Versionscode: 6
+- Release-Name: 2.0
+- Versionscode: 7
 - Status: abgeschlossen
-- Store-Seite zuletzt aktualisiert: "Jul 31, 2026"
+- Store-Seite zuletzt aktualisiert: 2026-11-12
 
 Versionshinweise zum Google-Play-Release sind in den Store-Daten nicht enthalten. Die aktuelle Google-Play-Beschreibung nennt Messwerte für PPFD / PAR, DLI, Lux, Foot-Candle und Farbtemperatur, 33 Pflanzenprofile, sechs Einsatzmodi, einen Messverlauf mit CSV-Export sowie Durchschnitts-, Spitzen- und Minimalwerte.
 

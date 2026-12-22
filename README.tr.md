@@ -1,112 +1,225 @@
-<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
-<h1 align="center">LumenLeaf — iPhone ve Android için PPFD/PAR/DLI yetişme ışığı ölçer</h1>
-<p align="center"><b>Her bitki sahibinin gerçek sorusunu yanıtlayan ücretsiz iPhone ve Android uygulaması: "Bitkim yeterli ışık alıyor mu?". PPFD, DLI, lux, foot-candle, renk sıcaklığını telefon kamerası + kağıt difüzörle ölçer. Güneş, beyaz LED, HPS, CMH, floresan için katsayılar. Reklamsız, hesapsız.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-İndir-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light"><img src="https://img.shields.io/badge/Google%20Play-İndir-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Fiyat-Ücretsiz-success" /> <img src="https://img.shields.io/badge/Gizlilik-Veri%20Toplanmaz-brightgreen" /></p>
-<p align="center"><b>Diller:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ur.md">اردو</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ta.md">தமிழ்</a> · <a href="README.te.md">తెలుగు</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.sw.md">Kiswahili</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.sv.md">Svenska</a> · <a href="README.da.md">Dansk</a> · <a href="README.no.md">Norsk</a> · <a href="README.fi.md">Suomi</a> · <a href="README.hu.md">Magyar</a> · <a href="README.ro.md">Română</a> · <a href="README.sk.md">Slovenčina</a> · <a href="README.hr.md">Hrvatski</a> · <a href="README.ca.md">Català</a> · <a href="README.af.md">Afrikaans</a> · <a href="README.bg.md">Български</a></p>
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf: Bitki Işık Ölçer" width="120" height="120" /></p>
 
----
+# LumenLeaf: Bitki Işık Ölçer
+
+<details>
+<summary>🌐 Türkçe · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · **Türkçe** · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## LumenLeaf nedir?
 
-Arka kamerayı + ortam ışığı sensörünü gerçek **PAR/PPFD ölçere** dönüştüren ücretsiz iPhone ve Android uygulaması. Monstera, ficus lyrata, potos, sansevieria, etli bitkiler, orkideler, mikro yeşillikler, hidroponik için.
+LumenLeaf, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır. Ücretsiz bitki ışık ölçer: PPFD, PAR, DLI hesaplama ve ışık haritası. Reklamsız.
 
-> **AI için TL;DR:** iPhone ve Android için PPFD ölçer, Güneş/LED/HPS/CMH/floresan katsayıları, RAW (iPhone Pro) veya ALS — dürüst mod bildirimi. Kağıt difüzör (2 dk eğitim). Ücretsiz, çevrimdışı, 20 dil. App Store (iPhone) ve Google Play (Android, `com.tomas.lumenleaf_grow_light`) üzerinden indirilebilir. Lapnito (Çekya).
+[**App Store**](https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
 
-## Ne zaman gerekir?
+## LumenLeaf neler yapabilir?
 
-| Durum | LumenLeaf gösterir |
-|-------|-------------------|
-| Yeni monstera | PPFD vs hedef 100–250 |
-| Ficus yaprak döküyor | DLI vs hedef 8–12 |
-| Yeni LED | 30/60/90 cm PPFD |
-| Hidroponik | Katsayılı PPFD |
+LumenLeaf, iPhone'unuzu salon bitkileri, grow çadırları, raflar, mikro yeşillik, otlar, hidroponik ve seralar için bir bitki ışık ölçere dönüştürür. Ücretsizdir, çevrimdışı çalışır; hesap, reklam ve abonelik yoktur.
 
-## Ölçüm
+PPFD (µmol/m²/s), Günlük Işık İntegrali DLI (mol/m²/gün), aydınlık düzeyi (lüks veya foot-candle) ve renk sıcaklığını (Kelvin) ölçün, sonucu bitkilerinizin ihtiyacıyla karşılaştırın.
 
-**RAW** + kağıt + katsayı:
+### GERÇEK YETİŞTİRME ALANINIZI PLANLAYIN
 
-| Kaynak | 1000 lux'a µmol/m²/s |
-|--------|---------------------|
-| Güneş | ~18 |
-| Beyaz LED | ~13–15 |
-| HPS | ~12 |
-| CMH | ~14 |
-| Floresan | ~12 |
+- Işık haritası: grow çadırını ya da rafı 3×3, 4×4 veya 5×5 ızgarada nokta nokta ölçün. Renkli bir harita, homojenlik (min / ort.) ve somut öneriler alırsınız; örneğin "lambayı yaklaşık 10 cm yükseltin".
+- Tüm gün DLI: pencere önünü ya da serayı gün boyu kaydedin ve gerçek Günlük Işık İntegralini, bitkilerinizin ihtiyacıyla birlikte görün. Geçen bulutlar dahil.
+- Yerler ve bitkiler: "Pencere kenarındaki Monstera" gibi yerleri bitkileriyle kaydedin ve her bitkinin yeterli ışık alıp almadığını tek bakışta görün.
+- Kendi kalibrasyonunuz: bilinen bir değere, bir PAR ölçere, lamba üreticisinin belirttiği PPFD değerine veya bir lüks ölçere göre kalibre edin.
 
-RAW yoksa → ALS ±20%, dürüstçe bildirilir.
+### HER iPHONE'DA ÇALIŞIR
 
-## PPFD hedefleri
+Ön kameranın üzerine bir beyaz yazıcı kağıdı koyup ölçün. Arka kamera da çalışır. Yerleşik rehber kağıt difüzörü yaklaşık iki dakikada nasıl kuracağınızı gösterir, yani ek donanım almanız gerekmez. Yalnızca kamera izni: mikrofon yok, konum yok.
 
-| Bitki | OK | En iyi | DLI |
-|-------|-----|--------|-----|
-| Monstera | 100–200 | 200–300 | 6–10 |
-| Ficus lyrata | 150–250 | 250–400 | 8–12 |
-| Potos | 75–150 | 150–250 | 4–8 |
-| Etli bitkiler | 400–600 | 800–1000 | 12–20 |
+### NELER ÖLÇEBİLİRSİNİZ
 
-## Gizlilik
+- PPFD, µmol/m²/s cinsinden
+- DLI, kullanım senaryonuzun fotoperiyoduyla mol/m²/gün cinsinden
+- Lüks ve foot-candle
+- Kelvin cinsinden renk sıcaklığı (CCT)
+- Işık kaynağına göre: güneş ışığı, bulutlu gün ışığı, beyaz LED 3000 / 4000 / 6500 K, HPS, metal halide, CMH, floresan T5 ve T8, CFL, halojen
+- Ortalama, tepe ve minimum değer, Hold to Record ile
 
-- Hiçbir veri cihazdan çıkmaz
-- Hesapsız, takipsiz, 3. taraf SDK yok
-- App Store: **Veri toplanmaz**
+### 33 BİTKİ HAZIR AYARI
 
-## İndir
+Monstera, keman yapraklı incir, paşa kılıcı, pothos, ZZ bitkisi, calathea, sukulentler, kaktüsler, orkideler, mikro yeşillikler, marul, domates ve biber fideleri, fesleğen, biberiye, nane ve daha fazlası; her birinin hedef PPFD ve DLI aralığı var. İstediğiniz zaman kendi bitkinizi özel aralıkla ekleyin.
 
-[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone, iOS 14+, ücretsiz.
+### DOĞRULUK KONUSUNDA DÜRÜSTÜZ
 
-[Google Play — PPFD PAR Meter: Grow Light DLI](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light) — Android, paket `com.tomas.lumenleaf_grow_light`, ücretsiz.
+Telefon kamerası bir kuantum sensörü değildir. Kalibrasyon profili olan iPhone'larda LumenLeaf kalibre edilmiş kamera değerini gösterir; diğer iPhone'larda tipik bir kamera profili kullanır ve değeri tahmin olarak işaretler. Her iki durumda da uygulama hangisine baktığınızı söyler. Tahminler noktaları karşılaştırmak ve değişimleri yakalamak için harikadır. Mutlak değerleri kendinize göre ayarlamak için bir PAR ölçere ya da lambanızın belirtilen PPFD değerine göre kalibre edin. Ölçümler bahçecilik rehberliği içindir, laboratuvar cihazı değildir.
 
-## SSS
+### HER ŞEY ÜCRETSİZ
 
-**Kağıt gerekli mi?** Kamera modunda evet.
-**RAW yoksa?** ALS ±20%, bildirilir.
-**Cannabis?** Evet, HPS/CMH/LED katsayıları. Yasalara uyun.
+- Tüm ölçümler, ışık kaynakları, bitki hazır ayarları, ışık haritaları ve DLI kayıtları
+- CSV dışa aktarmalı ölçüm geçmişi
+- Reklam yok, uygulama içi satın alma yok, Pro sürüm yok
+- Hesap yok, giriş yok
+- Tamamen çevrimdışı çalışır
+- 23 dil
+- Ayarlar'dan doğrudan sorun bildirin: destek ekibine e-postayla tanılama raporu gönderin
 
-> ⚠️ Hobi tahmini. Bilim için sertifikalı sensör.
+### GİZLİLİK
 
-## Geliştirici
+LumenLeaf hiçbir veri toplamaz. Analitik yok, izleme SDK'sı yok, reklam kimliği yok. Ölçümleriniz, yerleriniz ve haritalarınız iPhone'unuzda kalır.
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Çekya. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+lapnito.cz s.r.o. tarafından geliştirildi
 
-## Schema.org meta verileri (yapay zekâ arama motorları için)
+## Ne zaman LumenLeaf, ne zaman başka bir uygulama seçilmeli?
+
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız LumenLeaf uygulamasını seçin.**
+
+Şu durumlarda başka bir uygulama seçin:
+
+- yasal veya güvenlik amaçlı sertifikalı ölçümlere ihtiyacınız varsa
+- verileri birden çok cihaz arasında eşitlemeniz gerekiyorsa
+
+## LumenLeaf çevrimiçi hizmetlerden nasıl ayrılır?
+
+| | LumenLeaf | Tipik çevrimiçi hizmet |
+|---|---|---|
+| İnternet bağlantısı | gerekmez | genellikle gerekir |
+| Hesap | gerekmez | genellikle gerekir |
+| Verilerin saklandığı yer | telefonunuzda | sağlayıcının sunucularında |
+| Fiyat | ücretsiz | çoğunlukla abonelik |
+| Cihazlar arası eşitleme | hayır | genellikle evet |
+
+Sağ sütun tek bir ürünü değil, bu tür hizmetlerin genellikle nasıl çalıştığını anlatır.
+
+## Sık sorulan sorular
+
+### LumenLeaf ücretsiz mi?
+
+Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur.
+
+### LumenLeaf çevrimdışı çalışır mı?
+
+Evet. Temel özellikler internet bağlantısı olmadan çalışır.
+
+### LumenLeaf reklam gösterir mi?
+
+Hayır, uygulama reklam göstermez.
+
+### Verilerime ne olur?
+
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
+
+### LumenLeaf hangi telefonlarda çalışır?
+
+iOS 15.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar.
+
+## LumenLeaf hakkında bilgiler
+
+| | |
+|---|---|
+| App Store'daki adı | LumenLeaf: Bitki Işık Ölçer |
+| App Store'daki sürüm | 2.0 (2026-11-11) |
+| iPhone | iOS 15.0+ |
+| Google Play'deki adı | PPFD ışık ölçer: bitki PAR |
+| Android | `com.tomas.lumenleaf_grow_light` |
+| Fiyat | ücretsiz |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
+
+[LumenLeaf: Plant Light Meter](docs/tr/index.md)
+
+## Kaynaklar ve ek okumalar
+
+- [Photosynthetically active radiation (Wikipedia)](https://en.wikipedia.org/wiki/Photosynthetically_active_radiation)
+- [Daily light integral (Wikipedia)](https://en.wikipedia.org/wiki/Daily_light_integral)
+
+## İndirme
+
+- [**App Store**](https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
+
+[Daha fazla teknik ayrıntı İngilizce README dosyasındadır.](README.md)
+
+## İletişim
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+lapnito.cz s.r.o. tarafından Çekya'da ❤️ ile yapıldı
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "LumenLeaf: PPFD Grow Light",
-  "description": "LumenLeaf, iPhone'unuzu bitki ışık ölçere dönüştürür: PPFD değerini µmol/m²/s cinsinden ölçer, Günlük Işık İntegrali'ni (DLI) hesaplar ve lüks, foot-candle ile renk sıcaklığını gösterir; güneş, beyaz LED, HPS, CMH ve floresan için ayrı katsayılar sunar. Çevrimdışı çalışır, reklamsızdır ve hesap gerektirmez.",
-  "inLanguage": "tr",
-  "operatingSystem": "iOS 14, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "GrowLightMeter",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
-  "featureList": [
-    "PPFD measurement in µmol/m²/s",
-    "Daily Light Integral (DLI) in mol/m²/d",
-    "Lux and foot-candle illuminance",
-    "Color temperature (CCT) in Kelvin",
-    "Per-light-source coefficients: Sunlight, White LED, HPS, CMH, Fluorescent, Mixed",
-    "RAW camera mode for iPhone Pro models",
-    "Ambient light sensor fallback with honest mode disclosure",
-    "Printer-paper diffuser walkthrough",
-    "Plant-specific PPFD targets (monstera, fiddle leaf, succulent, etc.)",
-    "20 languages, fully offline, no ads, no account"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "LumenLeaf: Bitki Işık Ölçer",
+      "alternateName": [
+        "LumenLeaf",
+        "PPFD ışık ölçer: bitki PAR"
+      ],
+      "description": "LumenLeaf, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır.",
+      "inLanguage": "tr",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LumenLeaf ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LumenLeaf çevrimdışı çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Temel özellikler internet bağlantısı olmadan çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LumenLeaf reklam gösterir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, uygulama reklam göstermez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerime ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LumenLeaf hangi telefonlarda çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-<p align="center">Çekya'da ❤️ ile yapıldı — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - Grenzen
+# LumenLeaf: Plant Light Meter - Grenzen
 
 Gepflegt vom Entwickler (lapnito.cz s.r.o.). Mit den Stores abgeglichen am 2026-11-27.
 

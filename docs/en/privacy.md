@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - privacy
+# LumenLeaf: Plant Light Meter - privacy
 
 Maintained by the developer (lapnito.cz s.r.o.). Verified against the stores on 2026-11-27.
 

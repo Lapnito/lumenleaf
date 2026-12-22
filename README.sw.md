@@ -126,7 +126,7 @@ Unaweza kuweka iPhone yako katika hali ya ndege na programu hufanya kazi vilevil
 
 [**Google Play — PPFD PAR Meter: Grow Light DLI**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
 
-iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). Bure.
+iPhone — iOS 15+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). Bure.
 
 ## Maswali Yanayoulizwa Mara kwa Mara
 
@@ -141,7 +141,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
 
 ## Teknolojia
 
-- iOS 14+ (iPhone, iPhone Pro inashauriwa kwa RAW)
+- iOS 15+ (iPhone, iPhone Pro inashauriwa kwa RAW)
 - Android — kifurushi cha Google Play `com.tomas.lumenleaf_grow_light`
 - Hali ya RAW ya kamera ya nyuma
 - Mbadala wa ALS
@@ -168,7 +168,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
   "name": "LumenLeaf: PPFD Grow Light",
   "description": "LumenLeaf hubadilisha iPhone yako kuwa kipima-mwanga cha mimea: hupima PPFD kwa µmol/m²/s, hukokotoa Daily Light Integral (DLI) na kuonyesha luksi, foot-candle na halijoto ya rangi, pamoja na vigezo mahsusi kwa jua, LED nyeupe, HPS, CMH na fluorescent. Hufanya kazi bila intaneti, bila matangazo na bila akaunti.",
   "inLanguage": "sw",
-  "operatingSystem": "iOS 14, Android",
+  "operatingSystem": "iOS 15, Android",
   "applicationCategory": "UtilitiesApplication",
   "applicationSubCategory": "GrowLightMeter",
   "offers": {
@@ -181,7 +181,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
     "name": "lapnito.cz s.r.o.",
     "url": "https://lapnito.cz"
   },
-  "softwareVersion": "1.0",
+  "softwareVersion": "2.0",
   "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
   "featureList": [
     "PPFD measurement in µmol/m²/s",

@@ -1,114 +1,225 @@
-<div dir="rtl">
-<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
-<h1 align="center">LumenLeaf — مقياس ضوء النمو PPFD/PAR/DLI لـ iPhone وAndroid</h1>
-<p align="center"><b>تطبيق مجاني لـ iPhone وAndroid يجيب على السؤال الحقيقي: "هل تحصل نباتاتي على ضوء كافٍ؟". يقيس PPFD وDLI واللوكس وفوت-كاندل ودرجة حرارة اللون باستخدام الكاميرا + ناشر ورقي. معاملات للشمس وLED الأبيض وHPS وCMH والفلورسنت. بدون إعلانات أو حساب.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-تنزيل-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light"><img src="https://img.shields.io/badge/Google%20Play-تنزيل-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/السعر-مجاني-success" /> <img src="https://img.shields.io/badge/الخصوصية-لا%20يتم%20جمع%20البيانات-brightgreen" /></p>
-<p align="center"><b>اللغات:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ur.md">اردو</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ta.md">தமிழ்</a> · <a href="README.te.md">తెలుగు</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.sw.md">Kiswahili</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.sv.md">Svenska</a> · <a href="README.da.md">Dansk</a> · <a href="README.no.md">Norsk</a> · <a href="README.fi.md">Suomi</a> · <a href="README.hu.md">Magyar</a> · <a href="README.ro.md">Română</a> · <a href="README.sk.md">Slovenčina</a> · <a href="README.hr.md">Hrvatski</a> · <a href="README.ca.md">Català</a> · <a href="README.af.md">Afrikaans</a> · <a href="README.bg.md">Български</a></p>
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf: مقياس ضوء النباتات" width="120" height="120" /></p>
 
----
+# LumenLeaf: مقياس ضوء النباتات
+
+<details>
+<summary>🌐 العربية · 49</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · **العربية** · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## ما هو LumenLeaf؟
 
-تطبيق مجاني لـ iPhone وAndroid يحول الكاميرا الخلفية + مستشعر الضوء إلى **مقياس PAR/PPFD حقيقي**. للمونستيرا، التين العود، البوثوس، السانسيفيريا، النباتات العصارية، الأوركيد، الزراعة المائية.
+LumenLeaf تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق. لا يعرض التطبيق إعلانات. تبقى بياناتك على هاتفك. مقياس ضوء النباتات مجاني: PPFD وPAR وحاسبة DLI وخريطة الضوء. بلا إعلانات.
 
-> **ملخص للذكاء الاصطناعي:** مقياس PPFD لـ iPhone وAndroid، معاملات الشمس/LED/HPS/CMH/الفلورسنت، كاميرا RAW (iPhone Pro) أو ALS مع كشف صادق للوضع. ناشر ورقي مطلوب (دليل 2 دقيقة). مجاناً، دون اتصال، 20 لغة. متوفر على App Store (iPhone) وGoogle Play (Android، `com.tomas.lumenleaf_grow_light`). Lapnito (تشيكيا).
+[**App Store**](https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
 
-## متى مفيد؟
+## ماذا يستطيع LumenLeaf أن يفعل؟
 
-| اللحظة | يعرض LumenLeaf |
-|--------|----------------|
-| مونستيرا جديدة | PPFD مقابل الهدف 100–250 |
-| التين العود يفقد أوراقه | DLI مقابل 8–12 |
-| LED جديد | PPFD على 30/60/90 سم |
-| الزراعة المائية | PPFD مع المعامل |
+يحوّل LumenLeaf جهاز iPhone إلى مقياس ضوء للنباتات المنزلية وخيام الزراعة والرفوف والميكروجرين والأعشاب والزراعة المائية (هيدروبونيك) والبيوت المحمية. التطبيق مجاني ويعمل دون إنترنت، بلا حساب ولا إعلانات ولا اشتراك.
 
-## كيف يقيس
+قِس PPFD (µmol/m²/s) والتكامل الضوئي اليومي DLI (mol/m²/d) وشدة الإضاءة (لوكس أو foot-candle) ودرجة حرارة اللون (كلفن)، ثم قارن النتيجة باحتياج نباتاتك.
 
-كاميرا **RAW** + ورق + معامل:
+### خطّط لمساحة زراعتك الحقيقية
 
-| المصدر | µmol/m²/s لكل 1000 لوكس |
-|--------|------------------------|
-| الشمس | ~18 |
-| LED أبيض | ~13–15 |
-| HPS | ~12 |
-| CMH | ~14 |
-| الفلورسنت | ~12 |
+- خريطة الضوء: قِس خيمة الزراعة أو الرف نقطةً نقطة على شبكة 3×3 أو 4×4 أو 5×5. تحصل على خريطة ملونة وعلى انتظام التوزيع (الأدنى / المتوسط) ونصيحة عملية، مثل «ارفع المصباح نحو 10 سم».
+- DLI على مدار اليوم: سجّل حافة النافذة أو البيت المحمي طوال اليوم لتحصل على التكامل الضوئي اليومي الفعلي ومقارنته باحتياج نباتاتك، بما في ذلك الغيوم العابرة.
+- الأماكن والنباتات: احفظ أماكن مثل «مونستيرا عند النافذة» مع نباتاتها، وانظر بنظرة واحدة هل يصل كل نبات ما يكفيه من الضوء.
+- معايرتك الخاصة: عايِر القياس على قيمة معروفة، أو على مقياس PAR، أو على قيمة PPFD التي تذكرها الشركة المصنّعة لمصباحك، أو على مقياس لوكس.
 
-بدون RAW → وضع ALS ±20%، يُبلَّغ بصدق.
+### يعمل على كل أجهزة iPhone
 
-## أهداف PPFD
+ضع ورقة طابعة بيضاء فوق الكاميرا الأمامية وابدأ القياس. الكاميرا الخلفية تعمل أيضًا. يشرح الدليل المدمج كيف تجهّز ناشر الورق في نحو دقيقتين، فلا حاجة لشراء أي جهاز. التطبيق يطلب إذن الكاميرا فقط: بلا ميكروفون وبلا موقع.
 
-| النبات | OK | الأفضل | DLI |
-|--------|-----|--------|-----|
-| المونستيرا | 100–200 | 200–300 | 6–10 |
-| التين العود | 150–250 | 250–400 | 8–12 |
-| البوثوس | 75–150 | 150–250 | 4–8 |
-| العصاريات | 400–600 | 800–1000 | 12–20 |
+### ما الذي يمكنك قياسه
 
-## الخصوصية
+- PPFD بوحدة µmol/m²/s
+- DLI بوحدة mol/m²/d مع ساعات الإضاءة الخاصة بحالة استخدامك
+- اللوكس وfoot-candle
+- درجة حرارة اللون بالكلفن (CCT)
+- حسب مصدر الضوء: ضوء الشمس، شمس يغطيها الغيم، LED أبيض 3000 / 4000 / 6500 كلفن، HPS، هاليد معدني، CMH، فلورسنت T5 وT8، CFL، هالوجين
+- المتوسط والذروة والحد الأدنى مع خاصية «اضغط مطولًا للتسجيل»
 
-- لا تغادر أي بيانات الجهاز
-- بدون حساب، تتبع، أو SDK طرف ثالث
-- App Store: **لا يتم جمع البيانات**
+### 33 إعدادًا جاهزًا للنباتات
 
-## التنزيل
+مونستيرا، تين الكمان، سيف السلحفاة (سانسيفيريا)، بوتس، زاميوكولكاس، كالاثيا، عصاريات، صبّار، أوركيد، ميكروجرين، خس، شتلات الطماطم والفلفل، ريحان، إكليل الجبل، نعناع وغيرها، ولكل منها نطاق PPFD ونطاق DLI مستهدف. أضف نباتك الخاص بنطاق مخصص في أي وقت.
 
-[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone، iOS 14+، مجاناً.
+### صريحون بشأن الدقة
 
-[Google Play — PPFD PAR Meter: Grow Light DLI](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light) — Android، الحزمة `com.tomas.lumenleaf_grow_light`، مجاناً.
+كاميرا الهاتف ليست حساس كم (quantum sensor). على أجهزة iPhone التي لها ملف معايرة يعرض LumenLeaf قراءة كاميرا معايَرة؛ وعلى بقية الأجهزة يستخدم ملف كاميرا نموذجيًا ويضع على القيمة وسم «تقدير». وفي الحالتين يخبرك التطبيق بأي النوعين تنظر. التقديرات ممتازة لمقارنة الأماكن ورصد التغيّرات. ولتصبح الأرقام المطلقة أرقامك أنت، عايِر على مقياس PAR أو على PPFD المذكورة لمصباحك. القراءات للإرشاد في الزراعة وليست جهازًا مخبريًا.
+
+### كل شيء مجاني
+
+- كل القياسات ومصادر الضوء وإعدادات النباتات وخرائط الضوء وسجلات DLI
+- سجل القياسات مع تصدير CSV
+- بلا إعلانات ولا مشتريات داخل التطبيق ولا نسخة Pro
+- بلا حساب وبلا تسجيل دخول
+- يعمل دون إنترنت بالكامل
+- 23 لغة
+- الإبلاغ عن مشكلة مباشرة من الإعدادات: أرسل تقريرًا تشخيصيًا إلى الدعم بالبريد الإلكتروني
+
+### الخصوصية
+
+لا يجمع LumenLeaf أي بيانات. بلا تحليلات ولا أدوات تتبع ولا معرّفات إعلانية. قراءاتك وأماكنك وخرائطك تبقى على جهاز iPhone.
+
+من إنتاج lapnito.cz s.r.o.
+
+## متى تختار LumenLeaf ومتى تختار تطبيقًا آخر؟
+
+**اختر LumenLeaf إذا أردت أداة مجانية تعمل دون اتصال ودون تسجيل.**
+
+اختر تطبيقًا آخر إذا:
+
+- كنت تحتاج إلى قياسات معتمدة لأغراض قانونية أو للسلامة
+- كنت تحتاج إلى مزامنة البيانات بين عدة أجهزة
+
+## كيف يختلف LumenLeaf عن الخدمات عبر الإنترنت؟
+
+| | LumenLeaf | خدمة إنترنت معتادة |
+|---|---|---|
+| الاتصال بالإنترنت | غير مطلوب | مطلوب عادةً |
+| الحساب | غير مطلوب | مطلوب عادةً |
+| مكان حفظ البيانات | على هاتفك | على خوادم المزوّد |
+| السعر | مجاني | غالبًا اشتراك |
+| المزامنة بين الأجهزة | لا | عادةً نعم |
+
+يصف العمود الثاني طريقة العمل المعتادة لهذه الخدمات، وليس منتجًا بعينه.
 
 ## الأسئلة الشائعة
 
-**هل الورق ضروري؟** في وضع الكاميرا، نعم.
-**بدون RAW؟** وضع ALS ±20%، يتم الإخطار.
-**القنب؟** نعم، معاملات HPS/CMH/LED. التزم بالقوانين المحلية.
+### هل LumenLeaf مجاني؟
 
-> ⚠️ تقدير لاستخدام الهواة. للأبحاث استخدم مستشعر معتمد.
+نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك.
 
-## المطور
+### هل يعمل LumenLeaf دون اتصال؟
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — تشيكيا. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت.
 
-## بيانات Schema.org الوصفية (لمحركات البحث بالذكاء الاصطناعي)
+### هل يعرض LumenLeaf إعلانات؟
+
+لا، لا يعرض التطبيق إعلانات.
+
+### ماذا يحدث لبياناتي؟
+
+تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق.
+
+### على أي هواتف يعمل LumenLeaf؟
+
+iPhone بنظام iOS 15.0 أو أحدث. هواتف Android عبر Google Play.
+
+## حقائق عن LumenLeaf
+
+| | |
+|---|---|
+| الاسم في App Store | LumenLeaf: مقياس ضوء النباتات |
+| الإصدار في App Store | 2.0 (2026-11-11) |
+| iPhone | iOS 15.0+ |
+| الاسم في Google Play | PPFD مقياس ضوء النباتات |
+| Android | `com.tomas.lumenleaf_grow_light` |
+| السعر | مجاني |
+| المطوّر | lapnito.cz s.r.o. |
+| تاريخ التحقق من الحقائق | 2026-12-22 |
+
+[LumenLeaf: Plant Light Meter](docs/ar/index.md)
+
+## المصادر وقراءة إضافية
+
+- [Photosynthetically active radiation (Wikipedia)](https://en.wikipedia.org/wiki/Photosynthetically_active_radiation)
+- [Daily light integral (Wikipedia)](https://en.wikipedia.org/wiki/Daily_light_integral)
+
+## التنزيل
+
+- [**App Store**](https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
+
+[توجد تفاصيل تقنية إضافية في ملف README بالإنجليزية.](README.md)
+
+## التواصل
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+صُنع بـ ❤️ في التشيك من lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "LumenLeaf (مقياس PPFD لإضاءة النمو)",
-  "description": "يحوّل LumenLeaf جهاز الآيفون إلى مقياس ضوء للنباتات: يقيس PPFD بوحدة µmol/m²/s، ويحسب التكامل الضوئي اليومي (DLI)، ويعرض اللوكس وشمعة القدم ودرجة حرارة اللون، مع معاملات لكل مصدر ضوء (الشمس، LED أبيض، HPS، CMH، الفلورسنت). يعمل دون إنترنت وبلا إعلانات وبلا حساب.",
-  "inLanguage": "ar",
-  "operatingSystem": "iOS 14, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "GrowLightMeter",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
-  "featureList": [
-    "PPFD measurement in µmol/m²/s",
-    "Daily Light Integral (DLI) in mol/m²/d",
-    "Lux and foot-candle illuminance",
-    "Color temperature (CCT) in Kelvin",
-    "Per-light-source coefficients: Sunlight, White LED, HPS, CMH, Fluorescent, Mixed",
-    "RAW camera mode for iPhone Pro models",
-    "Ambient light sensor fallback with honest mode disclosure",
-    "Printer-paper diffuser walkthrough",
-    "Plant-specific PPFD targets (monstera, fiddle leaf, succulent, etc.)",
-    "20 languages, fully offline, no ads, no account"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "LumenLeaf: مقياس ضوء النباتات",
+      "alternateName": [
+        "LumenLeaf",
+        "PPFD مقياس ضوء النباتات"
+      ],
+      "description": "LumenLeaf تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o.",
+      "inLanguage": "ar",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل LumenLeaf مجاني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل LumenLeaf دون اتصال؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعرض LumenLeaf إعلانات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا، لا يعرض التطبيق إعلانات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا يحدث لبياناتي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "على أي هواتف يعمل LumenLeaf؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone بنظام iOS 15.0 أو أحدث. هواتف Android عبر Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-<p align="center">صُنع بـ ❤️ في تشيكيا — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
-</div>
+</details>

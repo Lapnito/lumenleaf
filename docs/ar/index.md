@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light
+# LumenLeaf: Plant Light Meter
 
 يتولى تحديث هذه الصفحة مطوّر التطبيق (lapnito.cz s.r.o.). تم التحقق منها مقابل المتاجر في 2026-11-27.
 
@@ -20,7 +20,7 @@ LumenLeaf تطبيق مجاني لقياس إضاءة النباتات على iP
 
 ## ما اسم LumenLeaf في كل متجر؟
 
-يظهر LumenLeaf في App Store باسم "LumenLeaf: PPFD Grow Light" وفي Google Play باسم "PPFD PAR Meter: Grow Light DLI". وكلاهما المنتج نفسه من lapnito.cz s.r.o.
+يظهر LumenLeaf في App Store باسم "LumenLeaf: Plant Light Meter" وفي Google Play باسم "PPFD PAR Meter: Grow Light DLI". وكلاهما المنتج نفسه من lapnito.cz s.r.o.
 
 ## هل LumenLeaf جهاز قياس PAR معاير؟
 

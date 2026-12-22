@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - disponibilidad
+# LumenLeaf: Plant Light Meter - disponibilidad
 
 Mantenido por el desarrollador (lapnito.cz s.r.o.). Verificado con las tiendas el 2026-11-27.
 
@@ -6,12 +6,12 @@ LumenLeaf se puede instalar hoy desde el App Store en iPhone y desde Google Play
 
 ## ¿Puedo instalar LumenLeaf en iPhone?
 
-Sí. LumenLeaf está disponible en el App Store como "LumenLeaf: PPFD Grow Light".
+Sí. LumenLeaf está disponible en el App Store como "LumenLeaf: Plant Light Meter".
 
 - Enlace: https://apps.apple.com/us/app/id6771374329
 - Versión: 2.0
 - Estado: lista para la venta
-- Versión mínima de iOS: no se indica en la ficha de la tienda
+- Versión mínima de iOS: iOS 15.0+
 - Categoría: Utilities (Utilidades), categoría secundaria Lifestyle (Estilo de vida)
 - Clasificación por edad: 4+
 
@@ -20,8 +20,8 @@ Sí. LumenLeaf está disponible en el App Store como "LumenLeaf: PPFD Grow Light
 Sí. LumenLeaf está disponible en Google Play como "PPFD PAR Meter: Grow Light DLI".
 
 - Enlace: https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light
-- Nombre de la versión de producción: 1.0
-- Última actualización de la página: "Jul 31, 2026"
+- Nombre de la versión de producción: 2.0
+- Última actualización de la página: 2026-11-12
 - Versión mínima de Android: no se indica en la ficha de la tienda
 - Tamaño de descarga: no se indica en la ficha de la tienda
 - Clasificación de contenido: "Everyone" (para todos los públicos)
@@ -29,10 +29,6 @@ Sí. LumenLeaf está disponible en Google Play como "PPFD PAR Meter: Grow Light 
 ## ¿LumenLeaf funciona igual en todos los teléfonos?
 
 No. El modo de medición depende del dispositivo. La ficha de Google Play indica que, en la mayoría de los teléfonos Android, LumenLeaf lee el sensor de luz ambiental (ALS) y marca el valor como estimación. El modo de cámara de precisión (camera-grade) solo se activa en los dispositivos que el desarrollador ha calibrado, que la ficha describe como "a short list today" (una lista corta por ahora). La app siempre muestra en qué modo estás. Las fichas no publican la lista de dispositivos calibrados.
-
-## ¿Por qué el número de versión es distinto en cada tienda?
-
-El App Store muestra la versión 2.0 y la versión de producción de Google Play se llama 1.0. Las notas de estas versiones no se indican en la ficha de la tienda. Consulta el [Historial de versiones](changelog.md).
 
 ## ¿En cuántos idiomas están las páginas de la tienda?
 

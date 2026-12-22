@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - Funktionen
+# LumenLeaf: Plant Light Meter - Funktionen
 
 Gepflegt vom Entwickler (lapnito.cz s.r.o.). Mit den Stores abgeglichen am 2026-11-27.
 

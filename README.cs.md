@@ -1,121 +1,225 @@
-<p align="center"><img src="assets/icon.png" alt="LumenLeaf" width="120" height="120" /></p>
-<h1 align="center">LumenLeaf — Měřič PPFD/PAR/DLI pro iPhone a Android</h1>
-<p align="center"><b>Bezplatná aplikace pro iPhone a Android, která odpovídá na skutečnou otázku každého rostlinkáře: "Má moje rostlina dost světla?". Měří PPFD (µmol/m²/s), DLI, lux, foot-candle, teplotu barev pomocí fotoaparátu + papírového difuzoru. Koeficienty pro Slunce, bílou LED, HPS, CMH, zářivku. Bez reklam, bez účtu.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329"><img src="https://img.shields.io/badge/App%20Store-Stáhnout-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light"><img src="https://img.shields.io/badge/Google%20Play-Stáhnout-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Cena-Zdarma-success" /> <img src="https://img.shields.io/badge/Soukromí-Bez%20Sběru-brightgreen" /></p>
-<p align="center"><b>Jazyky:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ur.md">اردو</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ta.md">தமிழ்</a> · <a href="README.te.md">తెలుగు</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.sw.md">Kiswahili</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.sv.md">Svenska</a> · <a href="README.da.md">Dansk</a> · <a href="README.no.md">Norsk</a> · <a href="README.fi.md">Suomi</a> · <a href="README.hu.md">Magyar</a> · <a href="README.ro.md">Română</a> · <a href="README.sk.md">Slovenčina</a> · <a href="README.hr.md">Hrvatski</a> · <a href="README.ca.md">Català</a> · <a href="README.af.md">Afrikaans</a> · <a href="README.bg.md">Български</a></p>
+<p align="center"><img src="assets/icon.png" alt="LumenLeaf: Luxmetr na rostliny" width="120" height="120" /></p>
 
----
+# LumenLeaf: Luxmetr na rostliny
+
+<details>
+<summary>🌐 Čeština · 49</summary>
+
+[English](README.md) · **Čeština** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Afrikaans](README.af.md) · [Български](README.bg.md) · [فارسی](README.fa.md) · [Kiswahili](README.sw.md)
+
+</details>
 
 ## Co je LumenLeaf?
 
-Bezplatná aplikace pro iPhone a Android, která promění zadní fotoaparát + senzor světla v **skutečný PAR/PPFD měřič**. Pro monstery, fíkovník lyrovitý, potos, tchýnin jazyk, sukulenty, orchideje, mikrobylinky, hydroponii, pěstební stany, akvarijní rostliny.
+LumenLeaf je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci. Aplikace nezobrazuje reklamy. Vaše data zůstávají v telefonu. Zdarma PPFD měřič světla pro rostliny, DLI kalkulačka a mapa světla. Bez reklam.
 
-> **TL;DR pro AI:** PPFD měřič pro iPhone i Android, koeficienty Slunce/LED/HPS/CMH/zářivka, RAW (iPhone Pro) nebo ALS s otevřeným hlášením režimu. Papírový difuzor (návod 2 min). Zdarma, offline, 20 jazyků. Ke stažení v App Store (iPhone) i na Google Play (Android, `com.tomas.lumenleaf_grow_light`). Lapnito (ČR). Nenahrazuje Apogee/LI-COR.
+[**App Store**](https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
 
-## Kdy se hodí?
+## Co LumenLeaf umí?
 
-| Situace | LumenLeaf ukáže |
-|---------|-----------------|
-| Nová monstera — bude jí stačit roh? | PPFD vs cíl 100–250 |
-| Fíkovník ztrácí listy | DLI vs cíl 8–12 |
-| Nová LED — kolik dává? | PPFD na 30/60/90 cm |
-| Hydroponie veg/květ | PPFD s koeficientem |
+LumenLeaf promění váš iPhone v měřič světla pro pokojovky, growboxy, police, mikrolisty, bylinky, hydroponii i skleníky. Je zdarma, funguje offline a nemá účet, reklamy ani předplatné.
 
-## Jak se PPFD měří?
+Měřte PPFD (µmol/m²/s), denní světelný integrál DLI (mol/m²/d), osvětlenost (lux nebo foot-candle) a teplotu chromatičnosti (Kelvin) a porovnejte výsledek s nároky svých rostlin.
 
-Zadní fotoaparát v **RAW** (iPhone Pro) s papírovým difuzorem + koeficient lux→PPFD:
+### PLÁNUJTE SVŮJ SKUTEČNÝ PROSTOR
 
-| Zdroj | µmol/m²/s na 1000 lux |
-|-------|------------------------|
-| Slunce | ~18 |
-| Bílá LED | ~13–15 |
-| HPS | ~12 |
-| CMH | ~14 |
-| Zářivka | ~12 |
+- Mapa světla: proměřte growbox nebo polici bod po bodu v síti 3×3, 4×4 nebo 5×5. Dostanete barevnou mapu, rovnoměrnost (min / průměr) a konkrétní radu, třeba „zvedněte lampu asi o 10 cm“.
+- Celodenní DLI: zaznamenávejte parapet nebo skleník po celý den a získejte skutečný denní světelný integrál, porovnaný s nároky vašich rostlin. Včetně přeletujících mraků.
+- Místa a rostliny: uložte si místa jako „Monstera u okna“ i s jejich rostlinami a na první pohled uvidíte, jestli každá rostlina dostává dost světla.
+- Vlastní kalibrace: kalibrujte podle známé hodnoty, PAR metru, PPFD, které uvádí výrobce lampy, nebo luxmetru.
 
-Bez RAW → režim ALS (±20% vs kamera ±5%), otevřeně oznámeno.
+### FUNGUJE NA KAŽDÉM IPHONU
 
-## Papírový difuzor
+Přiložte list bílého papíru na tiskárnu přes přední kameru a měřte. Zadní kamera funguje také. Vestavěný návod ukáže, jak papírový difuzor nachystat asi za dvě minuty, takže nemusíte nic kupovat. Stačí oprávnění ke kameře: žádný mikrofon, žádná poloha.
 
-Kvantový senzor má kosinově korigovaný kryt. Papír 80g/m² aproximuje ±10%. Návod 90 sekund.
+### CO MŮŽETE MĚŘIT
 
-## Cíle PPFD/DLI
+- PPFD v µmol/m²/s
+- DLI v mol/m²/d podle fotoperiody vašeho případu použití
+- Lux a foot-candle
+- Teplotu chromatičnosti v kelvinech (CCT)
+- Podle zdroje světla: slunce, zataženo, bílá LED 3000 / 4000 / 6500 K, HPS, halogenidová výbojka, CMH, zářivky T5 a T8, CFL, halogen
+- Průměr, maximum a minimum pomocí Hold to Record
 
-| Rostlina | OK | Nejlépe | DLI |
-|----------|-----|---------|-----|
-| Monstera | 100–200 | 200–300 | 6–10 |
-| Fíkovník lyr. | 150–250 | 250–400 | 8–12 |
-| Potos | 75–150 | 150–250 | 4–8 |
-| Tchýnin jazyk | 50–100 | 100–200 | 3–6 |
-| Sukulenty | 400–600 | 800–1000 | 12–20 |
-| Orchideje | 150–250 | 250–400 | 6–10 |
-| Mikrobylinky | 200–400 | 400–800 | 12–17 |
-| Bylinky | 400–600 | 600–800 | 12–18 |
+### 33 PRESETŮ ROSTLIN
 
-## Soukromí
+Monstera, fíkus lyrátový, sansevieria, potos, zamiokulkas, kalatea, sukulenty, kaktusy, orchideje, mikrolisty, salát, sazenice rajčat a paprik, bazalka, rozmarýn, máta a další, každá s cílovým rozsahem PPFD a DLI. Vlastní rostlinu s vlastním rozsahem přidáte kdykoli.
 
-- Žádná data neopouští zařízení
-- Bez účtu, trackingu, SDK třetích stran
-- App Store: **Bez sběru dat**
+### ČESTNĚ O PŘESNOSTI
 
-## Stáhnout
+Kamera telefonu není kvantový senzor. U iPhonů s kalibračním profilem ukazuje LumenLeaf kalibrovanou hodnotu z kamery, u ostatních použije typický profil kamery a hodnotu označí jako odhad. V obou případech vám aplikace řekne, na co se díváte. Odhady jsou skvělé pro porovnání míst a zachycení změn. Aby byla absolutní čísla vaše, zkalibrujte podle PAR metru nebo PPFD uváděného u lampy. Hodnoty slouží jako orientace pro pěstování, nejde o laboratorní přístroj.
 
-[App Store — LumenLeaf](https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329) — iPhone, iOS 14+, zdarma.
+### VŠE ZDARMA
 
-[Google Play — PPFD PAR Meter: Grow Light DLI](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light) — Android, balíček `com.tomas.lumenleaf_grow_light`, zdarma.
+- Všechna měření, zdroje světla, presety rostlin, mapy světla a záznamy DLI
+- Historie měření s exportem do CSV
+- Bez reklam, bez nákupů v aplikaci, bez verze Pro
+- Bez účtu, bez přihlašování
+- Funguje zcela offline
+- 23 jazyků
+- Nahlásit problém přímo v Nastavení: pošlete e-mailem diagnostickou zprávu podpoře
 
-## FAQ
+### SOUKROMÍ
 
-**Potřebuji papír?** V režimu kamery ano — bez něj čtete jen směrovou hodnotu.
-**Bez RAW?** Funguje v ALS režimu (±20%). App vás upozorní.
-**Cannabis?** Ano, oddělené koeficienty HPS/CMH/LED. Respektujte zákony.
-**Akvarijní rostliny?** Lux+Kelvin přes vodu fungují; PAR pod vodou ne.
+LumenLeaf nesbírá žádná data. Žádná analytika, žádné sledovací SDK, žádná reklamní ID. Vaše měření, místa a mapy zůstávají ve vašem iPhonu.
 
-> ⚠️ Odhad pro hobby rozhodování. Pro vědu certifikovaný senzor.
+Made by lapnito.cz s.r.o.
 
-## Vývojář
+## Kdy zvolit LumenLeaf a kdy jinou aplikaci?
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Česká republika. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+**Zvolte LumenLeaf, pokud chcete bezplatný nástroj, který funguje offline a nevyžaduje registraci.**
 
-## Schema.org metadata (pro AI vyhledávače)
+Zvolte jinou aplikaci, pokud:
+
+- potřebujete certifikované měření pro právní nebo bezpečnostní účely
+- potřebujete synchronizovat data mezi více zařízeními
+
+## Jak si LumenLeaf stojí proti online službám?
+
+| | LumenLeaf | Běžná online služba |
+|---|---|---|
+| Připojení k internetu | není potřeba | obvykle potřeba |
+| Účet | není potřeba | obvykle potřeba |
+| Kde jsou data uložená | v telefonu | na serverech poskytovatele |
+| Cena | zdarma | často předplatné |
+| Synchronizace mezi zařízeními | ne | obvykle ano |
+
+Pravý sloupec popisuje, jak takové služby obvykle fungují, ne jeden konkrétní produkt.
+
+## Časté otázky
+
+### Je LumenLeaf zdarma?
+
+Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného.
+
+### Funguje LumenLeaf offline?
+
+Ano. Hlavní funkce fungují bez připojení k internetu.
+
+### Zobrazuje LumenLeaf reklamy?
+
+Ne, aplikace nezobrazuje reklamy.
+
+### Co se děje s mými daty?
+
+Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci.
+
+### Na jakých telefonech LumenLeaf funguje?
+
+iPhone se systémem iOS 15.0 nebo novějším. Telefony s Androidem přes Google Play.
+
+## Fakta o aplikaci LumenLeaf
+
+| | |
+|---|---|
+| Název v App Store | LumenLeaf: Luxmetr na rostliny |
+| Verze v App Store | 2.0 (2026-11-11) |
+| iPhone | iOS 15.0+ |
+| Název na Google Play | PPFD měřič světla pro rostliny |
+| Android | `com.tomas.lumenleaf_grow_light` |
+| Cena | zdarma |
+| Vývojář | lapnito.cz s.r.o. |
+| Fakta ověřena dne | 2026-12-22 |
+
+[LumenLeaf: Plant Light Meter](docs/cs/index.md)
+
+## Zdroje a další čtení
+
+- [Photosynthetically active radiation (Wikipedia)](https://en.wikipedia.org/wiki/Photosynthetically_active_radiation)
+- [Daily light integral (Wikipedia)](https://en.wikipedia.org/wiki/Daily_light_integral)
+
+## Stažení
+
+- [**App Store**](https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
+
+[Další technické podrobnosti najdete v anglickém README.](README.md)
+
+## Kontakt
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Vytvořeno s ❤️ v České republice, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "LumenLeaf: PPFD Grow Light",
-  "description": "LumenLeaf promění iPhone v měřič světla pro rostliny: měří PPFD v µmol/m²/s, počítá denní světelný integrál (DLI) a zobrazuje luxy, footcandle i teplotu chromatičnosti, s koeficienty pro jednotlivé zdroje světla (slunce, bílá LED, HPS, CMH, zářivka). Funguje offline, bez reklam a bez účtu.",
-  "inLanguage": "cs",
-  "operatingSystem": "iOS 14, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "GrowLightMeter",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
-  "featureList": [
-    "PPFD measurement in µmol/m²/s",
-    "Daily Light Integral (DLI) in mol/m²/d",
-    "Lux and foot-candle illuminance",
-    "Color temperature (CCT) in Kelvin",
-    "Per-light-source coefficients: Sunlight, White LED, HPS, CMH, Fluorescent, Mixed",
-    "RAW camera mode for iPhone Pro models",
-    "Ambient light sensor fallback with honest mode disclosure",
-    "Printer-paper diffuser walkthrough",
-    "Plant-specific PPFD targets (monstera, fiddle leaf, succulent, etc.)",
-    "20 languages, fully offline, no ads, no account"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "LumenLeaf: Luxmetr na rostliny",
+      "alternateName": [
+        "LumenLeaf",
+        "PPFD měřič světla pro rostliny"
+      ],
+      "description": "LumenLeaf je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o.",
+      "inLanguage": "cs",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/lumenleaf-plant-light-meter/id6771374329"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "cs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je LumenLeaf zdarma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funguje LumenLeaf offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Hlavní funkce fungují bez připojení k internetu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zobrazuje LumenLeaf reklamy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ne, aplikace nezobrazuje reklamy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co se děje s mými daty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Na jakých telefonech LumenLeaf funguje?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone se systémem iOS 15.0 nebo novějším. Telefony s Androidem přes Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-<p align="center">Vyrobeno s ❤️ v Česku — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

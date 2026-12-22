@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - dostupnost
+# LumenLeaf: Plant Light Meter - dostupnost
 
 Spravuje vývojář aplikace (lapnito.cz s.r.o.). Ověřeno proti obchodům 2026-11-27.
 
@@ -6,12 +6,12 @@ LumenLeaf si dnes můžete nainstalovat z App Store na iPhone a z Google Play na
 
 ## Můžu si LumenLeaf nainstalovat na iPhone?
 
-Ano. LumenLeaf je v App Store dostupný jako "LumenLeaf: PPFD Grow Light".
+Ano. LumenLeaf je v App Store dostupný jako "LumenLeaf: Plant Light Meter".
 
 - Odkaz: https://apps.apple.com/us/app/id6771374329
 - Verze: 2.0
 - Stav: připraveno k prodeji
-- Minimální verze iOS: v záznamu v obchodě neuvedeno
+- Minimální verze iOS: iOS 15.0+
 - Kategorie: Utilities (Utility), vedlejší kategorie Lifestyle (Životní styl)
 - Věkové hodnocení: 4+
 
@@ -20,8 +20,8 @@ Ano. LumenLeaf je v App Store dostupný jako "LumenLeaf: PPFD Grow Light".
 Ano. LumenLeaf je na Google Play dostupný jako "PPFD PAR Meter: Grow Light DLI".
 
 - Odkaz: https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light
-- Název produkčního vydání: 1.0
-- Poslední aktualizace stránky: "Jul 31, 2026"
+- Název produkčního vydání: 2.0
+- Poslední aktualizace stránky: 2026-11-12
 - Minimální verze Androidu: v záznamu v obchodě neuvedeno
 - Velikost ke stažení: v záznamu v obchodě neuvedeno
 - Hodnocení obsahu: "Everyone" (pro všechny)
@@ -29,10 +29,6 @@ Ano. LumenLeaf je na Google Play dostupný jako "PPFD PAR Meter: Grow Light DLI"
 ## Funguje LumenLeaf na každém telefonu stejně?
 
 Ne. Režim měření závisí na zařízení. Záznam na Google Play uvádí, že na většině telefonů s Androidem čte LumenLeaf senzor okolního světla (ALS) a hodnotu označuje jako odhad. Režim fotoaparátu v měřicí kvalitě (camera-grade) se zapne jen na zařízeních, která vývojář zkalibroval. Záznam to označuje jako "a short list today" (zatím krátký seznam). Aplikace vždy ukazuje, v jakém režimu jste. Záznamy seznam kalibrovaných zařízení nezveřejňují.
-
-## Proč se čísla verzí v obou obchodech liší?
-
-App Store ukazuje verzi 2.0 a produkční vydání na Google Play se jmenuje 1.0. Poznámky k vydání těchto verzí v záznamu v obchodě uvedené nejsou. Viz [Historie verzí](changelog.md).
 
 ## V kolika jazycích jsou stránky v obchodech?
 

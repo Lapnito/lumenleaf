@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light
+# LumenLeaf: Plant Light Meter
 
 Gepflegt vom Entwickler (lapnito.cz s.r.o.). Mit den Stores abgeglichen am 2026-11-27.
 
@@ -20,7 +20,7 @@ Die Store-Einträge nennen Zimmerpflanzen (Monstera, Geigenfeige, Efeutute, Boge
 
 ## Wie heißt LumenLeaf in den einzelnen Stores?
 
-LumenLeaf heißt im App Store "LumenLeaf: PPFD Grow Light" und bei Google Play "PPFD PAR Meter: Grow Light DLI". Beides ist dasselbe Produkt von lapnito.cz s.r.o.
+LumenLeaf heißt im App Store "LumenLeaf: Plant Light Meter" und bei Google Play "PPFD PAR Meter: Grow Light DLI". Beides ist dasselbe Produkt von lapnito.cz s.r.o.
 
 ## Ist LumenLeaf ein kalibriertes PAR-Messgerät?
 

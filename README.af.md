@@ -126,7 +126,7 @@ Jy kan jou iPhone in vliegtuigmodus sit en die toep werk presies dieselfde.
 
 [**Google Play — PPFD PAR Meter: Grow Light DLI**](https://play.google.com/store/apps/details?id=com.tomas.lumenleaf_grow_light)
 
-iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). Gratis.
+iPhone — iOS 15+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). Gratis.
 
 ## Gereelde vrae
 
@@ -141,7 +141,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
 
 ## Tegnologie
 
-- iOS 14+ (iPhone; iPhone Pro word vir RAW aanbeveel)
+- iOS 15+ (iPhone; iPhone Pro word vir RAW aanbeveel)
 - Android — Google Play-pakket `com.tomas.lumenleaf_grow_light`
 - Agterste kamera se RAW-modus
 - ALS-terugvalmodus
@@ -168,7 +168,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
   "name": "LumenLeaf: PPFD Grow Light",
   "description": "LumenLeaf verander jou iPhone in 'n ligmeter vir plante: dit meet PPFD in µmol/m²/s, bereken die daaglikse ligintegraal (DLI) en wys lux, voetkerse en kleurtemperatuur, met afsonderlike koëffisiënte vir son, wit LED, HPS, CMH en fluoresserend. Werk aflyn, sonder advertensies en sonder rekening.",
   "inLanguage": "af",
-  "operatingSystem": "iOS 14, Android",
+  "operatingSystem": "iOS 15, Android",
   "applicationCategory": "UtilitiesApplication",
   "applicationSubCategory": "GrowLightMeter",
   "offers": {
@@ -181,7 +181,7 @@ iPhone — iOS 14+. Android — Google Play (`com.tomas.lumenleaf_grow_light`). 
     "name": "lapnito.cz s.r.o.",
     "url": "https://lapnito.cz"
   },
-  "softwareVersion": "1.0",
+  "softwareVersion": "2.0",
   "downloadUrl": "https://apps.apple.com/us/app/lumenleaf-ppfd-grow-light/id6771374329",
   "featureList": [
     "PPFD measurement in µmol/m²/s",

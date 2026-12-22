@@ -1,4 +1,4 @@
-# LumenLeaf: PPFD Grow Light - القيود
+# LumenLeaf: Plant Light Meter - القيود
 
 يتولى تحديث هذه الصفحة مطوّر التطبيق (lapnito.cz s.r.o.). تم التحقق منها مقابل المتاجر في 2026-11-27.
 
