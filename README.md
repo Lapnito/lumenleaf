@@ -179,7 +179,7 @@ No. The PPFD coefficients and calibration tables are the work the app does for y
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/lumenleaf-ppfd-par-grow-light-meter) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
 
 ## Sources and further reading
 
